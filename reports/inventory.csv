@@ -1,0 +1,26 @@
+sku,product,category,lead,stock,daily,forecast,cover,risk,reorder,abc,xyz
+14,Toner,Face,14,12,2.0,60,6.0,Urgent,44,C,Y
+20,Body scrub,Body,16,23,2.714,81,8.5,Urgent,59,C,Y
+6,SPF fluid,Sun,14,189,27.643,829,6.8,Urgent,585,A,X
+1,Root serum,Hair,10,73,14.321,430,5.1,Urgent,271,A,X
+23,Lip mask,Lip,16,100,5.679,170,17.6,Watch,71,B,Y
+12,Face wash,Face,11,105,7.679,230,13.7,Watch,87,A,Y
+9,Sun mist,Sun,20,96,3.929,118,24.4,Watch,38,B,Y
+15,Clay mask,Face,19,62,2.429,73,25.5,Watch,19,C,Y
+3,Repair mask,Hair,9,86,4.964,149,17.3,OK,0,B,Y
+18,Body wash,Body,12,140,4.857,146,28.8,OK,0,A,Y
+7,Sun stick,Sun,14,399,12.893,387,30.9,OK,0,A,X
+21,Tint balm,Lip,10,474,16.25,488,29.2,OK,0,A,X
+10,Body SPF,Sun,17,159,4.179,125,38.1,OK,0,B,Y
+24,Clear balm,Lip,11,87,2.643,79,32.9,OK,0,C,Y
+4,Scalp tonic,Hair,10,85,2.643,79,32.2,OK,0,B,Y
+2,Daily shampoo,Hair,19,283,6.714,201,42.1,OK,0,A,X
+19,Foot cream,Body,14,114,3.071,92,37.1,OK,0,B,Y
+13,Night serum,Face,16,164,4.071,122,40.3,OK,0,A,Y
+22,Lip butter,Lip,17,298,7.071,212,42.1,OK,0,B,Y
+5,Hair oil,Hair,18,109,2.464,74,44.2,OK,0,C,Y
+16,Body milk,Body,11,596,15.429,463,38.6,OK,0,A,X
+8,SPF gel,Sun,9,386,8.536,256,45.2,OK,0,A,X
+11,Barrier cream,Face,12,713,14.679,440,48.6,OK,0,A,X
+25,Lip scrub,Lip,12,99,1.893,57,52.3,OK,0,C,Z
+17,Hand cream,Body,10,358,6.929,208,51.7,OK,0,A,Y

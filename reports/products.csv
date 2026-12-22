@@ -1,0 +1,26 @@
+sku,product,category,price,unit_cost,lead
+1,Root serum,Hair,599,215,10
+2,Daily shampoo,Hair,399,122,19
+3,Repair mask,Hair,499,173,9
+4,Scalp tonic,Hair,349,99,10
+5,Hair oil,Hair,299,94,18
+6,SPF fluid,Sun,599,204,14
+7,Sun stick,Sun,399,149,14
+8,SPF gel,Sun,499,148,9
+9,Sun mist,Sun,349,128,20
+10,Body SPF,Sun,299,97,17
+11,Barrier cream,Face,599,160,12
+12,Face wash,Face,399,137,11
+13,Night serum,Face,499,188,16
+14,Toner,Face,349,99,14
+15,Clay mask,Face,299,115,19
+16,Body milk,Body,599,164,11
+17,Hand cream,Body,399,121,10
+18,Body wash,Body,499,177,12
+19,Foot cream,Body,349,121,14
+20,Body scrub,Body,299,118,16
+21,Tint balm,Lip,449,155,10
+22,Lip butter,Lip,249,70,17
+23,Lip mask,Lip,349,106,16
+24,Clear balm,Lip,199,74,11
+25,Lip scrub,Lip,149,49,12

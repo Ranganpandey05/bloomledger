@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BloomLedger · Personal care analytics</title>
+<style>
+:root{--ink:#173934;--green:#106953;--mint:#e0f1e7;--sub:#566f68;--paper:#f6f6f0;--line:#dfe6df;--red:#ab3728;--rose:#fee9df;--gold:#fae399}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.45 "Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}
+header,.dark{background:var(--ink);color:white}
+.wrap{width:min(1210px,94%);margin:auto}
+header .wrap,.row,nav,.brand,.filters,.legend{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header .wrap,.row{justify-content:space-between}
+header .wrap{min-height:69px}
+.brand,h1,h2,.number{font:normal 25px/1.16 Georgia,serif;letter-spacing:-.03em;margin:0}
+.brand{gap:10px}.brand span{font-style:italic;color:#cae4c9}
+nav{gap:4px;padding:10px 0}
+button,select{font:inherit;font-size:14px;font-weight:600;color:inherit;border:1px solid var(--line);padding:9px 13px;background:white;border-radius:8px;cursor:pointer}
+nav button{border:0;color:#deebe3;background:none}
+nav button[aria-pressed=true]{background:#365750;color:white}
+nav button:hover{color:var(--gold)}
+button:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #e99528;outline-offset:2px}
+.eyebrow,.badge,th,footer{font-size:11px;letter-spacing:.09em;text-transform:uppercase;font-weight:700}
+.eyebrow{color:var(--green)}
+header .eyebrow{color:#ddedd9}.dot{color:var(--gold);font-size:16px;vertical-align:-1px}
+.title{margin:27px 0 19px;align-items:flex-end}
+h1{font-size:clamp(32px,3.6vw,44px);margin-top:5px}
+h2{font-size:24px}
+p{margin:8px 0}
+small,.note,footer{color:var(--sub);font-size:13px}
+select:hover,button:hover{border-color:var(--green)}
+.filters{gap:8px}
+label{display:grid;gap:4px;color:var(--sub);font-size:12px;font-weight:600}
+label select{color:var(--ink)}
+.panel,.kpis{background:white;border:1px solid var(--line);border-radius:16px;margin-bottom:16px;min-width:0;padding:21px 24px}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);padding:19px 0}
+.kpi{padding:1px 24px}.kpi+.kpi{border-left:1px solid var(--line)}
+.number{font:600 clamp(24px,2.35vw,33px)/1.15 "Segoe UI",sans-serif;letter-spacing:-.045em;display:block;margin:5px 0}
+.kpi .note{font-size:14px;font-weight:600}
+.up,.down,.badge,.neutral{display:inline-block;background:var(--mint);color:var(--green);border-radius:5px;padding:2px 6px;font-weight:600;font-size:12px}
+.down,.Urgent{color:var(--red);background:var(--rose)}
+.Watch{background:#fff0c3;color:#805807}
+.neutral{background:var(--paper);color:var(--sub)}
+.grid{display:grid;grid-template-columns:minmax(0,1.92fr) minmax(290px,1fr);gap:16px;align-items:stretch}
+.grid.equal{grid-template-columns:1fr 1fr}
+.dark{border:0;background:#184c41;display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between;gap:15px}
+.dark h2{font-size:29px}.dark .eyebrow{color:var(--gold)}
+.dark p{color:#e2eee8;font-size:15px;line-height:1.55}.dark b{color:white}
+.dark button{color:var(--ink);background:var(--gold);border:0}
+.dark button:hover{background:white}
+.scroll{overflow:auto;margin:12px -6px 0}
+table{width:100%;border-collapse:collapse;white-space:nowrap;font-size:14px}
+td,th{text-align:right;padding:10px 8px;border-bottom:1px solid #eaf0ec}
+th{font-size:10.5px;color:var(--sub);background:#f5f8f5}
+td:first-child,th:first-child{text-align:left}
+tbody tr:last-child td{border:0}
+tbody tr:hover{background:#f5f8f5}
+.negative{color:var(--red)}
+.link{background:none;padding:0;color:var(--green);border:0;font-weight:600}
+.link:hover{text-decoration:underline}
+.heat td:not(:first-child){border:2px solid white;text-align:center;padding:6px 8px;border-radius:6px}
+.heat th:not(:first-child){text-align:center}
+.mini{height:5px;display:block;background:#eaf1ee;border-radius:3px;margin:4px 0 0}
+.mini i{display:block;height:100%;background:#4e9380;border-radius:3px}
+#chart svg{display:block;width:100%;min-width:515px;margin-top:6px}
+#chart{overflow:auto}
+#chart text{font:12px "Segoe UI",Arial,sans-serif;fill:#597068}
+#chart g:focus circle,#chart g:hover circle{stroke:var(--ink);fill:var(--gold);r:6px}
+#chart g:focus{outline:none}
+.legend{font-size:12px;color:var(--sub);gap:6px}
+.legend i{background:var(--mint);width:11px;height:11px;border-radius:3px}
+#tip{margin-left:auto;color:var(--ink);font-weight:600}
+details{margin:15px 0 28px;line-height:1.5}
+summary{font-weight:600;cursor:pointer;color:var(--green)}
+footer{font-size:10px;border-top:1px solid #d0dcd5;padding:15px 0 25px}
+@media(max-width:950px){
+header .wrap{padding:10px 0;gap:5px}header .eyebrow{display:none}
+.grid,.grid.equal{grid-template-columns:1fr;gap:0}.kpi{padding:0 14px}
+}
+@media(max-width:690px){
+.wrap{width:92%}.kpis{grid-template-columns:1fr 1fr;row-gap:18px}.kpi:nth-child(3){border:0}
+.title{margin:18px 0}.panel{padding:18px 16px}.kpi .note{font-size:12px}.kpi small{font-size:11px}
+header .wrap{display:block;padding:13px 0 0}nav{justify-content:space-between}nav button{font-size:13px;padding:8px}
+h2{font-size:22px}select{padding:8px;font-size:13px}.dark h2{font-size:25px}
+}
+@media print{body{background:white}header,.dark,.heat{-webkit-print-color-adjust:exact;print-color-adjust:exact}nav,button:not(.link){display:none}
+.panel,.kpis{break-inside:avoid}.scroll{overflow:visible}table{font-size:10px}td,th{padding:5px 3px}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<div class="brand">
+<svg width="32" height="35" viewBox="0 0 36 38" fill="#f9df8a" aria-hidden="true">
+<path d="M18 1Q4 14 18 23Q32 14 18 1Z"/><path d="M1 13Q0 30 17 30Q16 16 1 13M35 13Q36 30 19 30Q20 16 35 13" fill="#b9e3cf"/><path d="M8 36Q18 28 28 36Z"/></svg>
+<div>Bloom<span>Ledger</span></div></div>
+<nav aria-label="Report pages" id="nav"></nav>
+<div class="eyebrow"><span class="dot">●</span> &nbsp;Synthetic data</div>
+</div></header>
+<main class="wrap" id="app"></main>
+<footer class="wrap row"><span>BloomLedger &nbsp; / &nbsp; Fictional retail case study</span><span>Final outcomes by order date &nbsp; · &nbsp; INR &nbsp; · &nbsp; Jan 2025 – Jun 2026</span></footer>
+<script>
+const data=__DATA__;
+const $=id=>document.getElementById(id);
+const unique=x=>Array.from(new Set(x));
+const sum=(rows,key)=>rows.reduce((s,r)=>s+r[key],0);
+const fmt=n=>Math.round(n).toLocaleString('en-IN');
+const rs=n=>(n<0?'−':'')+'₹'+fmt(Math.abs(n));
+const pct=x=>(100*x).toFixed(1)+'%';
+const mult=x=>x.toFixed(2)+'×';
+const lakh=n=>Math.abs(n)<100000?rs(n):(n<0?'−':'')+'₹'+(Math.abs(n)/1e5).toFixed(2)+'L';
+const month=x=>new Date(x+'-01T00:00:00').toLocaleString('en-GB',{month:'short',year:'2-digit'});
+const pages=['Overview','Customers','Delivery','Inventory'];
+const months=unique(data.monthly.map(r=>r.month)).sort();
+const channels=['All channels', ...unique(data.monthly.map(r=>r.channel)).sort()];
+let page=0, period=3, channel=channels[0], metric='Net revenue', risk='All risks', category='All categories', shipChannel=channels[0];
+const options=(label,names,value,action)=>`<label>${label}<select onchange="${action}; render()">${names.map(n=>`<option ${n===value?'selected':''}>${n}</option>`).join('')}</select></label>`;
+const title=(name,scope,filters='')=>`<div class="row title"><div><div class="eyebrow">${scope}</div><h1>${name}</h1></div><div class="filters">${filters}</div></div>`;
+const kpis=items=>`<div class="kpis">${items.map(([name,val,hint])=>`<div class="kpi"><div class="note">${name}</div><strong class="number">${val}</strong><small>${hint}</small></div>`).join('')}</div>`;
+const panel=(heading,sub,body)=>`<section class="panel"><h2>${heading}</h2><p class="note">${sub}</p>${body}</section>`;
+const action=(label,heading,copy,button='')=>`<aside class="panel dark"><div class="eyebrow">${label}</div><div><h2>${heading}</h2><p>${copy}</p></div>${button}</aside>`;
+const table=(cols,rows,style='')=>`<div class="scroll"><table class="${style}"><thead><tr>${cols.map(c=>'<th scope="col">'+c+'</th>').join('')}</tr></thead><tbody>${rows.map(row=>'<tr>'+row.map(cell=>'<td>'+cell+'</td>').join('')+'</tr>').join('')}</tbody></table></div>`;
+const colored=(n,text)=>`<b class="${n<0?'negative':''}">${text}</b>`;
+const group=(rows,key)=>unique(rows.map(r=>r[key])).map(v=>[v,rows.filter(r=>r[key]===v)]);
+const match=(r,c)=>c===channels[0]||r.channel===c;
+
+function totals(rows){
+ const t={};
+ for(const field of ['gross','discounts','reversals','orders','kept','revenue','cm2','spend','attributed','acquired','rto','on_time','cogs','fees','freight'])
+   t[field]=sum(rows,field);
+ t.margin=t.cm2/t.revenue;
+ t.roas=t.attributed/t.spend;
+ t.cac=t.spend/t.acquired;
+ return t;
+}
+const metrics={'Net revenue':['revenue',lakh,rs],'CM2 margin':['margin',pct,pct],'Paid ROAS':['roas',mult,mult],'Blended CAC':['cac',rs,rs],'Orders':['orders',fmt,fmt]};
+function trend(rows){
+ const [field,short,full]=metrics[metric];
+ const values=months.map(m=>totals(rows.filter(r=>r.month===m))[field]);
+ const lo=Math.min(...values,0),hi=Math.max(...values,0);
+ const step=(hi-lo||1)/4;
+ const x=i=>84+34*i,y=v=>185-160*(v-lo)/(4*step);
+ const points=values.map((v,i)=>x(i)+','+y(v)).join(' ');
+ const tip=i=>month(months[i])+' · '+full(values[i]);
+ const start=x(values.length-period)-17;
+ return `<section class="panel"><div class="row"><h2>Monthly trend</h2>
+ ${options('Metric',Object.keys(metrics),metric,'metric=this.value')}</div>
+ <div id="chart"><svg viewBox="0 0 690 225" role="group" aria-label="${metric} by month">
+ <rect x="${start}" width="${679-start}" y="10" height="184" rx="6" fill="#e0f1e7"/>
+ ${[0,1,2,3,4].map(i=>`<path d="M75 ${y(lo+i*step)} H679" stroke="#cbdcd4" stroke-dasharray="3 4"/><text x="67" y="${y(lo+i*step)+4}" text-anchor="end">${short(lo+i*step)}</text>`).join('')}
+ <path d="M75 ${y(0)} H679" stroke="#789d92"/>
+ <polyline points="${points}" stroke="#09684e" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.3" fill="none"/>
+ ${values.map((v,i)=>`<g tabindex="0" aria-label="${tip(i)}" onfocus="$('tip').textContent=this.getAttribute('aria-label')" onmouseenter="$('tip').textContent=this.getAttribute('aria-label')">
+ <circle cx="${x(i)}" cy="${y(v)}" r="4.5" stroke="white" stroke-width="1.6" fill="${v<0?'#ab3728':'#09684e'}"/>
+ <rect x="${x(i)-15}" y="10" height="184" width="30" fill="transparent"/>
+ ${i%3===0||i===values.length-1?`<text x="${x(i)}" y="214" text-anchor="middle">${month(months[i])}</text>`:''}</g>`).join('')}
+ </svg></div><div class="legend"><i></i> Selected window <span id="tip">${tip(values.length-1)}</span></div></section>`;
+}
+
+function overview(){
+ const all=data.monthly.filter(r=>match(r,channel));
+ const active=r=>r.month>=months.at(-period);
+ const rows=all.filter(active),t=totals(rows);
+ const prior=totals(all.filter(r=>r.month>=months.at(-2*period)&&!active(r)));
+ const delta=(field,fallback)=>{
+   if(!prior.orders)return fallback;
+   const v=t[field]-prior[field];
+   const diff=field==='margin'?(100*v).toFixed(1)+' pp':pct(v/prior[field]);
+   return `<span class="${v*(field==='cac'?-1:1)>=0?'up':'down'}">${v>=0?'+':''}${diff}</span> vs prior ${period} mo`;
+ };
+ const ranked=group(rows,'channel').map(([name,a])=>({name,...totals(a)})).sort((a,b)=>b.margin-a.margin);
+ const w=ranked.at(-1);
+ const focus=channel===channels[0];
+ const info=w.cm2<0?
+   `${w.name} generated <b>${mult(w.roas)} paid ROAS</b> but lost <b>${rs(-w.cm2)}</b> after advertising. Hold the next budget increase and test lower bids against a matched control. Track total CM2 and kept orders.`:
+   `After freight, fees and ads, ${w.name} retained <b>${pct(w.margin)}</b> of revenue. Before adding spend, test whether the next rupee of advertising increases total contribution. Watch for a drop in organic orders.`;
+ const periods=[1,3,6,9,18].map(n=>n+' month'+(n===1?'':'s'));
+ const filters=options('Window',periods,periods.find(n=>parseInt(n)===period),'period=parseInt(this.value)')+options('Sales channel',channels,channel,'channel=this.value');
+ const campaigns=group(data.campaigns.filter(r=>match(r,channel)&&active(r)),'campaign');
+ return title('Growth & contribution','Personal care  /  '+(period>1?month(months.at(-period))+' – ':'')+'Jun 26  /  INR',filters)+
+ kpis([['Net revenue',lakh(t.revenue),delta('revenue',fmt(t.kept)+' kept orders')],['CM2 margin',pct(t.margin),delta('margin',lakh(t.cm2)+' contribution')],['Paid ROAS',mult(t.roas),delta('roas',lakh(t.spend)+' ad spend')],['Blended CAC',rs(t.cac),delta('cac',fmt(t.acquired)+' new buyers')]])+
+ '<div class="grid">'+trend(all)+action('Decision brief  /  '+w.name,w.cm2<0?'Review spend on '+w.name:'Test the next budget increase',info,
+ `<button onclick="channel='${focus?w.name:channels[0]}';metric='CM2 margin';render()">${focus?'Inspect '+w.name:'Compare all channels'} →</button>`)+'</div>'+
+ panel('Channel economics','Ranked by CM2 margin. Select a channel to inspect its trend and costs.',
+ table(['Channel','Orders','Revenue','AOV','Ad spend','ROAS','CAC','CM2','CM2 %'],ranked.map(r=>[
+ `<button class="link" onclick="channel='${r.name}';render();window.scrollTo(0,0)">${r.name} ↗</button>`,fmt(r.orders),rs(r.revenue),rs(r.revenue/r.kept),rs(r.spend),mult(r.roas),rs(r.cac),colored(r.cm2,rs(r.cm2)),colored(r.margin,pct(r.margin))])))+
+ '<div class="grid equal">'+
+ panel('From orders to contribution','Each deduction is shown separately.',
+ table(['Item','Amount'],[['Gross order value',rs(t.gross)],['Discounts',rs(-t.discounts)],['RTO and refund reversals',rs(-t.reversals)],['Net revenue',rs(t.revenue)],['Cost of goods',rs(-t.cogs)],['Freight',rs(-t.freight)],['Fees',rs(-t.fees)],['Advertising',rs(-t.spend)],['CM2',colored(t.cm2,rs(t.cm2))]]))+
+ panel('Campaign mix','Paid orders only. The final column deducts goods, fees, freight and media from attributed sales.',
+ table(['Campaign','Spend','Sales','ROAS','After ads'],campaigns.map(([c,a])=>[c,lakh(sum(a,'spend')),lakh(sum(a,'attributed')),mult(sum(a,'attributed')/sum(a,'spend')),colored(sum(a,'after_ads'),lakh(sum(a,'after_ads')))]))+
+ `<p>Ad labels describe attribution. A controlled test is needed to measure incremental sales.</p><p class="note">Across all orders in this selection, ${fmt(t.acquired)} buyers made their first kept purchase. ${pct(t.rto/t.orders)} of orders returned to origin.</p>`)+'</div>'+
+ '<details><summary>Definitions and scope</summary><p>L = lakh (₹1,00,000). AOV = net revenue per kept order. CM2 margin = contribution after advertising divided by net revenue, before fixed costs. Paid ROAS = paid-attributed net sales divided by ad spend. Blended CAC = all ad spend divided by all new buyers, including organic. Buyers are identified within each channel. Prior periods are equal-length adjacent windows. pp means percentage points. Other tabs use independent filters.</p></details>';
+}
+
+function customers(){
+ const cells=data.cohorts;
+ const retention=age=>{
+   const a=cells.filter(r=>r.age===age);
+   return pct(sum(a,'active')/sum(a,'buyers'));
+ };
+ const pairs=data.second_purchase.slice().sort((a,b)=>b.buyers-a.buyers);
+ const top=pairs[0];
+ const mature=group(cells,'cohort').filter(([,a])=>a.length>=6).map(([,a])=>a);
+ const gp=a=>sum(a.filter(r=>r.age<6),'gp_per_buyer');
+ const ltv=mature.reduce((t,a)=>t+gp(a)*a[0].buyers,0)/mature.reduce((t,a)=>t+a[0].buyers,0);
+ const matrix=group(cells,'cohort').map(([c,a])=>[
+   month(c),fmt(a[0].buyers),...[1,2,3,4,5,6].map(age=>{
+     const v=a.find(r=>r.age===age);
+     if(!v)return '—';
+     const alpha=Math.min(.94,v.retention*3.5);
+     return `<div title="${v.active} active buyers" style="padding:4px;border-radius:4px;background:rgba(8,94,72,${alpha});color:${alpha>.66?'white':'#112d23'}">${pct(v.active/v.buyers)}</div>`;
+   }),a.length>=6?rs(gp(a)):'—']);
+ return title('Repeat purchases','All channels  /  Jan 25 – Jun 26')+
+ kpis([['New buyers',fmt(sum(cells.filter(r=>r.age===0),'buyers')),'First kept order'],['Month 1',retention(1),'Eligible buyers active'],['Month 6',retention(6),'Eligible buyers active'],['6-month GP LTV',rs(ltv),'Mature cohorts · M0–M5']])+
+ panel('Retention by first purchase month','Each cell counts distinct buyers with a kept purchase in that calendar month as a share of the original cohort. Darker means higher. A dash means the window has not closed. GP LTV sums gross profit per original buyer from M0 through M5, before fees, shipping and ads.',
+ table(['Cohort','Buyers','M1','M2','M3','M4','M5','M6','GP LTV'],matrix,'heat'))+
+ '<div class="grid">'+panel('First to second order','Most frequent pairs among returning buyers, including same-product orders.',
+ table(['First','Second','Buyers','Mean days'],pairs.slice(0,8).map(r=>[r.first_product,r.second_product,fmt(r.buyers),r.mean_days])))+
+ action('Test design','When should a reminder arrive?',`For ${fmt(top.buyers)} buyers who moved from ${top.first_product} to ${top.second_product}, the mean gap was ${top.mean_days} days. Test an earlier reminder against no message. Measure 60-day repeat purchase among all eligible first buyers, including those who never return.`)+'</div>';
+}
+
+function delivery(){
+ const a=data.payments.filter(r=>match(r,shipChannel));
+ const t=totals(data.monthly.filter(r=>match(r,shipChannel)));
+ const rate=rows=>rows.length?pct(sum(rows,'failures')/sum(rows,'orders')):'—';
+ const cod=a.filter(r=>r.payment==='COD');
+ const prepaid=a.filter(r=>r.payment==='Prepaid');
+ const tiers=group(a,'tier').map(([tier,b])=>['Tier '+tier,
+   ...['COD','Prepaid'].flatMap(p=>{
+     const part=b.filter(r=>r.payment===p);
+     return [fmt(sum(part,'orders')),rate(part),rs(sum(part,'failed_freight'))];
+   })]);
+ return title('Delivery & returns','Full history  /  Jan 25 – Jun 26',options('Sales channel',channels,shipChannel,'shipChannel=this.value'))+
+ kpis([['COD RTO rate',rate(cod),fmt(sum(cod,'orders'))+' orders'],['Prepaid RTO rate',rate(prepaid),fmt(sum(prepaid,'orders'))+' orders'],['RTO freight',lakh(sum(a,'failed_freight')),'All failed deliveries'],['On time',pct(t.on_time/(t.orders-t.rto)),'Delivered orders only']])+
+ panel('Returns to origin by city tier','RTO = orders sent back before delivery divided by dispatched orders. Freight includes outbound and return costs. A dash means there were no orders for that payment method.',
+ table(['Tier','COD orders','COD RTO','COD freight lost','Prepaid orders','Prepaid RTO','Prepaid freight lost'],tiers))+
+ '<div class="grid">'+panel('Monthly service levels','On time includes orders delivered by promise even if refunded later.',
+ table(['Month','Dispatched','RTO','Delivered','On time'],months.slice(-6).map(m=>{
+   const z=totals(data.monthly.filter(r=>match(r,shipChannel)&&r.month===m));
+   return [month(m),fmt(z.orders),pct(z.rto/z.orders),fmt(z.orders-z.rto),pct(z.on_time/(z.orders-z.rto))];
+ })))+
+ (cod.length?action('Operations pilot','Test order confirmation',`Cash on delivery accounts for ${pct(sum(cod,'failed_freight')/sum(a,'failed_freight'))} of RTO freight. Randomise a confirmation step within each city tier. Compare contribution per checkout and track checkout abandonment. Buyer selection can explain part of the observed gap.`):
+ action('Channel scope','Prepaid orders only','This channel has no cash-on-delivery orders. Investigate late delivery by route and carrier before testing service changes.'))+'</div>';
+}
+
+function inventory(){
+ const a=data.inventory.filter(r=>(category==='All categories'||r.category===category)&&(risk==='All risks'||r.risk===risk)).sort((a,b)=>(a.cover-a.lead)-(b.cover-b.lead));
+ const filters=options('Category',['All categories',...unique(data.inventory.map(r=>r.category)).sort()],category,'category=this.value')+options('Risk',['All risks','Urgent','Watch','OK'],risk,'risk=this.value');
+ const t=table(['Product','Category','Class','Stock','Units/day','30-day units','Cover','Lead','Risk','Reorder'],a.map(r=>[
+   '<b>'+r.product+'</b>',r.category,r.abc+r.xyz,fmt(r.stock),Number(r.daily).toFixed(1),fmt(r.forecast),
+   `${Number(r.cover).toFixed(1)} d<span class="mini"><i style="width:${Math.min(100,100*r.cover/(r.lead+7))}%"></i></span>`,r.lead+' d',`<span class="badge ${r.risk}">${r.risk}</span>`,fmt(r.reorder)]));
+ return title('Inventory priorities','All channels  /  30 Jun 2026',filters)+
+ kpis([['Products',a.length,'Selected SKUs'],['Urgent',a.filter(r=>r.risk==='Urgent').length,'Cover below lead time'],['30-day forecast',fmt(sum(a,'forecast')),'Dispatched units'],['Suggested order',fmt(sum(a,'reorder')),'Units across flagged SKUs']])+
+ panel('Replenishment queue',a.length?(a[0].risk==='Urgent'?`Check inbound deliveries for ${a[0].product} first. Standard replenishment could arrive ${(a[0].lead-a[0].cover).toFixed(1)} days after stock runs out.`:'Sorted by cover minus lead time. Review open purchase orders before buying.'):'No matching products. Try a different risk level.',
+ (a.length?t:'')+'<p class="note">The bar shows cover relative to lead time plus seven days. Urgent items may run out before replenishment. Watch items have less than seven days of cushion. Flagged orders target lead time plus 14 days of demand, less current stock.</p><p class="note">A/B/C reflect cumulative revenue rank at 80% and 95% breaks. X/Y/Z reflect 12-week demand variability at 15% and 30% coefficient of variation. Dispatch volumes may differ from unconstrained demand. Stock levels are simulated. Check July seasonality before ordering sun care.</p>');
+}
+
+function render(){
+ $('nav').innerHTML=pages.map((name,i)=>`<button aria-pressed="${page===i}" onclick="page=${i};render()">${name}</button>`).join('');
+ $('app').innerHTML=[overview,customers,delivery,inventory][page]();
+}
+render();
+</script>
+</body>
+</html>

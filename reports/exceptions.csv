@@ -1,0 +1,46 @@
+source_row,order_id,reason
+101,101,Missing campaign
+102,102,Missing campaign
+103,103,Missing campaign
+104,104,Missing campaign
+105,105,Missing campaign
+106,106,Missing campaign
+107,107,Missing campaign
+108,108,Missing campaign
+111,111,Invalid discount
+112,112,Invalid discount
+113,113,Invalid discount
+114,114,Invalid discount
+115,115,Invalid discount
+116,116,Invalid discount
+117,117,Invalid discount
+118,118,Invalid discount
+121,121,Payout mismatch
+122,122,Payout mismatch
+123,123,Payout mismatch
+124,124,Payout mismatch
+125,125,Payout mismatch
+126,126,Payout mismatch
+127,127,Payout mismatch
+128,128,Payout mismatch
+131,131,Invalid transit time
+132,132,Invalid transit time
+133,133,Invalid transit time
+134,134,Invalid transit time
+135,135,Invalid transit time
+136,136,Invalid transit time
+137,137,Invalid transit time
+138,138,Invalid transit time
+72167,1,Duplicate ID
+72168,2,Duplicate ID
+72169,3,Duplicate ID
+72170,4,Duplicate ID
+72171,5,Duplicate ID
+72172,6,Duplicate ID
+72173,7,Duplicate ID
+72174,8,Duplicate ID
+72175,9,Duplicate ID
+72176,10,Duplicate ID
+72177,11,Duplicate ID
+72178,12,Duplicate ID
+72179,13,Duplicate ID
