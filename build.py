@@ -90,7 +90,7 @@ def build(data_only=False):
             },
             separators=(",", ":"),
         )
-        (ROOT / "index.html").write_text(
+        (ROOT / "retail.html").write_text(
             template.replace("__DATA__", payload), encoding="utf-8"
         )
         write_excel(OUT / "Weekly-Review.xlsx", data)

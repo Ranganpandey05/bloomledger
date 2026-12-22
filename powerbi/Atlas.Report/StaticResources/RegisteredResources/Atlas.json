@@ -1,0 +1,34 @@
+{
+  "name": "Stockroom Atlas",
+  "dataColors": [
+    "#00796d",
+    "#df733e",
+    "#152d38",
+    "#829eae",
+    "#bd9e54",
+    "#56899a"
+  ],
+  "background": "#ffffff",
+  "foreground": "#152d38",
+  "tableAccent": "#00796d",
+  "good": "#00796d",
+  "bad": "#df733e",
+  "neutral": "#476069",
+  "textClasses": {
+    "title": {
+      "color": "#152d38",
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 13
+    },
+    "label": {
+      "color": "#476069",
+      "fontFace": "Segoe UI",
+      "fontSize": 11
+    },
+    "callout": {
+      "color": "#152d38",
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 27
+    }
+  }
+}

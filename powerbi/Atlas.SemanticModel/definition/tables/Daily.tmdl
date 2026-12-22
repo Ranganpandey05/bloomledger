@@ -1,0 +1,96 @@
+table Daily
+
+	measure 'Dispatched' = SUM ( Daily[Units] )
+		formatString: #,##0
+
+	measure 'Net sales' = SUM ( Daily[Revenue] )
+		formatString: ₹#,##0;-₹#,##0;₹0
+
+	measure 'Variable cost' = SUM ( Daily[Cost] )
+		formatString: ₹#,##0;-₹#,##0;₹0
+
+	measure 'Ad spend' = SUM ( Daily[Spend] )
+		formatString: ₹#,##0;-₹#,##0;₹0
+
+	measure 'CM1' = [Net sales] - [Variable cost]
+		formatString: ₹#,##0;-₹#,##0;₹0
+
+	measure 'CM2' = [CM1] - [Ad spend]
+		formatString: ₹#,##0;-₹#,##0;₹0
+
+	measure 'CM2 margin' = DIVIDE ( [CM2], [Net sales] )
+		formatString: 0.0%;-0.0%;0.0%
+
+	measure 'CM1 per unit' = DIVIDE ( [CM1], [Dispatched] )
+		formatString: ₹#,##0.00;-₹#,##0.00;₹0.00
+
+	measure 'CM2 per unit' = DIVIDE ( [CM2], [Dispatched] )
+		formatString: ₹#,##0.00;-₹#,##0.00;₹0.00
+
+	measure 'As of' = CALCULATE ( MAX ( Daily[Date] ), REMOVEFILTERS () )
+		formatString: dd mmm yyyy
+
+	measure 'Recent dispatches' =
+			VAR Cutoff = [As of]
+			RETURN IF ( MAX ( Daily[Date] ) > Cutoff - 28, CALCULATE ( [Dispatched], KEEPFILTERS ( Daily[Date] > Cutoff - 28 ) ) )
+		formatString: #,##0
+
+	column 'Date'
+		dataType: dateTime
+		formatString: dd mmm yyyy
+		summarizeBy: none
+		sourceColumn: date
+
+	column 'SKU'
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: sku
+
+	column 'Channel'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: channel
+
+	column 'Units'
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: units
+
+	column 'Revenue'
+		dataType: decimal
+		isHidden
+		summarizeBy: none
+		sourceColumn: revenue
+
+	column 'Cost'
+		dataType: decimal
+		isHidden
+		summarizeBy: none
+		sourceColumn: cost
+
+	column 'Spend'
+		dataType: decimal
+		isHidden
+		summarizeBy: none
+		sourceColumn: ad_spend
+
+	column 'Month'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: month
+
+	partition Daily = m
+		mode: import
+		source =
+				let
+				    FilePath = Text.TrimEnd(DataFolder, {"\", "/"}) & "\daily.csv",
+				    Source = Csv.Document(File.Contents(FilePath), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"date", type date}, {"sku", type text}, {"channel", type text}, {"units", Int64.Type}, {"revenue", Currency.Type}, {"cost", Currency.Type}, {"ad_spend", Currency.Type}}, "en-US"),
+				    WithMonth = Table.AddColumn(Typed, "month", each Date.ToText([date], "yyyy-MM", "en-US"), type text)
+				in
+				    WithMonth
+
+	annotation PBI_ResultType = Table

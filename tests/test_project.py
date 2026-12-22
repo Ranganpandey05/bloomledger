@@ -124,7 +124,7 @@ class Checks(unittest.TestCase):
         self.assertAlmostEqual(float(holdout["wape"]), 0.077868, places=5)
 
     def test_dashboard(self):
-        doc = (ROOT / "index.html").read_text(encoding="utf-8")
+        doc = (ROOT / "retail.html").read_text(encoding="utf-8")
         data = json.JSONDecoder().raw_decode(doc.split("const data=", 1)[1])[0]
         self.assertEqual(
             sum(r["revenue"] for r in data["monthly"]),

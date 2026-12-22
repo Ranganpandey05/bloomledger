@@ -1,0 +1,2032 @@
+{
+  "as_of": "2026-06-30",
+  "days": 546,
+  "model": "ridge",
+  "horizon_days": 14,
+  "validation_windows": 3,
+  "test_start": "2026-06-17",
+  "test_end": "2026-06-30",
+  "models": [
+    {
+      "model": "mean_28",
+      "validation_wape": 0.091684,
+      "test_wape": 0.095988
+    },
+    {
+      "model": "naive_7",
+      "validation_wape": 0.146436,
+      "test_wape": 0.148106
+    },
+    {
+      "model": "ridge",
+      "validation_wape": 0.0891,
+      "test_wape": 0.096105
+    }
+  ],
+  "forecasts": [
+    {
+      "sku": "1",
+      "product": "Root serum",
+      "category": "Hair",
+      "stock": 73,
+      "lead_days": 10,
+      "daily_units": 14.563467,
+      "forecast_30": 436.9,
+      "cover_days": 5.01,
+      "risk": "Urgent",
+      "shortage_probability": 1.0,
+      "reorder": 277
+    },
+    {
+      "sku": "10",
+      "product": "Body SPF",
+      "category": "Sun",
+      "stock": 159,
+      "lead_days": 17,
+      "daily_units": 4.397024,
+      "forecast_30": 131.91,
+      "cover_days": 36.16,
+      "risk": "OK",
+      "shortage_probability": 0.0,
+      "reorder": 0
+    },
+    {
+      "sku": "11",
+      "product": "Barrier cream",
+      "category": "Face",
+      "stock": 713,
+      "lead_days": 12,
+      "daily_units": 15.026467,
+      "forecast_30": 450.79,
+      "cover_days": 47.45,
+      "risk": "OK",
+      "shortage_probability": 0.0,
+      "reorder": 0
+    },
+    {
+      "sku": "12",
+      "product": "Face wash",
+      "category": "Face",
+      "stock": 105,
+      "lead_days": 11,
+      "daily_units": 8.276436,
+      "forecast_30": 248.29,
+      "cover_days": 12.69,
+      "risk": "Watch",
+      "shortage_probability": 0.132,
+      "reorder": 102
+    },
+    {
+      "sku": "13",
+      "product": "Night serum",
+      "category": "Face",
+      "stock": 164,
+      "lead_days": 16,
+      "daily_units": 4.144085,
+      "forecast_30": 124.32,
+      "cover_days": 39.57,
+      "risk": "OK",
+      "shortage_probability": 0.0,
+      "reorder": 0
+    },
+    {
+      "sku": "14",
+      "product": "Toner",
+      "category": "Face",
+      "stock": 12,
+      "lead_days": 14,
+      "daily_units": 1.924349,
+      "forecast_30": 57.73,
+      "cover_days": 6.24,
+      "risk": "Urgent",
+      "shortage_probability": 1.0,
+      "reorder": 42
+    },
+    {
+      "sku": "15",
+      "product": "Clay mask",
+      "category": "Face",
+      "stock": 62,
+      "lead_days": 19,
+      "daily_units": 2.556682,
+      "forecast_30": 76.7,
+      "cover_days": 24.25,
+      "risk": "Watch",
+      "shortage_probability": 0.007,
+      "reorder": 23
+    },
+    {
+      "sku": "16",
+      "product": "Body milk",
+      "category": "Body",
+      "stock": 596,
+      "lead_days": 11,
+      "daily_units": 15.915392,
+      "forecast_30": 477.46,
+      "cover_days": 37.45,
+      "risk": "OK",
+      "shortage_probability": 0.0,
+      "reorder": 0
+    },
+    {
+      "sku": "17",
+      "product": "Hand cream",
+      "category": "Body",
+      "stock": 358,
+      "lead_days": 10,
+      "daily_units": 7.225137,
+      "forecast_30": 216.75,
+      "cover_days": 49.55,
+      "risk": "OK",
+      "shortage_probability": 0.0,
+      "reorder": 0
+    },
+    {
+      "sku": "18",
+      "product": "Body wash",
+      "category": "Body",
+      "stock": 140,
+      "lead_days": 12,
+      "daily_units": 5.058464,
+      "forecast_30": 151.75,
+      "cover_days": 27.68,
+      "risk": "OK",
+      "shortage_probability": 0.0,
+      "reorder": 0
+    },
+    {
+      "sku": "19",
+      "product": "Foot cream",
+      "category": "Body",
+      "stock": 114,
+      "lead_days": 14,
+      "daily_units": 3.003028,
+      "forecast_30": 90.09,
+      "cover_days": 37.96,
+      "risk": "OK",
+      "shortage_probability": 0.0,
+      "reorder": 0
+    },
+    {
+      "sku": "2",
+      "product": "Daily shampoo",
+      "category": "Hair",
+      "stock": 283,
+      "lead_days": 19,
+      "daily_units": 6.840148,
+      "forecast_30": 205.2,
+      "cover_days": 41.37,
+      "risk": "OK",
+      "shortage_probability": 0.0,
+      "reorder": 0
+    },
+    {
+      "sku": "20",
+      "product": "Body scrub",
+      "category": "Body",
+      "stock": 23,
+      "lead_days": 16,
+      "daily_units": 2.911046,
+      "forecast_30": 87.33,
+      "cover_days": 7.9,
+      "risk": "Urgent",
+      "shortage_probability": 0.999,
+      "reorder": 65
+    },
+    {
+      "sku": "21",
+      "product": "Tint balm",
+      "category": "Lip",
+      "stock": 474,
+      "lead_days": 10,
+      "daily_units": 16.66369,
+      "forecast_30": 499.91,
+      "cover_days": 28.45,
+      "risk": "OK",
+      "shortage_probability": 0.0,
+      "reorder": 0
+    },
+    {
+      "sku": "22",
+      "product": "Lip butter",
+      "category": "Lip",
+      "stock": 298,
+      "lead_days": 17,
+      "daily_units": 7.364884,
+      "forecast_30": 220.95,
+      "cover_days": 40.46,
+      "risk": "OK",
+      "shortage_probability": 0.0,
+      "reorder": 0
+    },
+    {
+      "sku": "23",
+      "product": "Lip mask",
+      "category": "Lip",
+      "stock": 100,
+      "lead_days": 16,
+      "daily_units": 5.464017,
+      "forecast_30": 163.92,
+      "cover_days": 18.3,
+      "risk": "Watch",
+      "shortage_probability": 0.133,
+      "reorder": 64
+    },
+    {
+      "sku": "24",
+      "product": "Clear balm",
+      "category": "Lip",
+      "stock": 87,
+      "lead_days": 11,
+      "daily_units": 2.718531,
+      "forecast_30": 81.56,
+      "cover_days": 32.0,
+      "risk": "OK",
+      "shortage_probability": 0.0,
+      "reorder": 0
+    },
+    {
+      "sku": "25",
+      "product": "Lip scrub",
+      "category": "Lip",
+      "stock": 99,
+      "lead_days": 12,
+      "daily_units": 2.005067,
+      "forecast_30": 60.15,
+      "cover_days": 49.37,
+      "risk": "OK",
+      "shortage_probability": 0.0,
+      "reorder": 0
+    },
+    {
+      "sku": "3",
+      "product": "Repair mask",
+      "category": "Hair",
+      "stock": 86,
+      "lead_days": 9,
+      "daily_units": 4.815539,
+      "forecast_30": 144.47,
+      "cover_days": 17.86,
+      "risk": "OK",
+      "shortage_probability": 0.0,
+      "reorder": 0
+    },
+    {
+      "sku": "4",
+      "product": "Scalp tonic",
+      "category": "Hair",
+      "stock": 85,
+      "lead_days": 10,
+      "daily_units": 2.741389,
+      "forecast_30": 82.24,
+      "cover_days": 31.01,
+      "risk": "OK",
+      "shortage_probability": 0.0,
+      "reorder": 0
+    },
+    {
+      "sku": "5",
+      "product": "Hair oil",
+      "category": "Hair",
+      "stock": 109,
+      "lead_days": 18,
+      "daily_units": 2.593631,
+      "forecast_30": 77.81,
+      "cover_days": 42.03,
+      "risk": "OK",
+      "shortage_probability": 0.0,
+      "reorder": 0
+    },
+    {
+      "sku": "6",
+      "product": "SPF fluid",
+      "category": "Sun",
+      "stock": 189,
+      "lead_days": 14,
+      "daily_units": 27.611853,
+      "forecast_30": 828.36,
+      "cover_days": 6.84,
+      "risk": "Urgent",
+      "shortage_probability": 1.0,
+      "reorder": 585
+    },
+    {
+      "sku": "7",
+      "product": "Sun stick",
+      "category": "Sun",
+      "stock": 399,
+      "lead_days": 14,
+      "daily_units": 12.665952,
+      "forecast_30": 379.98,
+      "cover_days": 31.5,
+      "risk": "OK",
+      "shortage_probability": 0.0,
+      "reorder": 0
+    },
+    {
+      "sku": "8",
+      "product": "SPF gel",
+      "category": "Sun",
+      "stock": 386,
+      "lead_days": 9,
+      "daily_units": 8.642334,
+      "forecast_30": 259.27,
+      "cover_days": 44.66,
+      "risk": "OK",
+      "shortage_probability": 0.0,
+      "reorder": 0
+    },
+    {
+      "sku": "9",
+      "product": "Sun mist",
+      "category": "Sun",
+      "stock": 96,
+      "lead_days": 20,
+      "daily_units": 4.111747,
+      "forecast_30": 123.35,
+      "cover_days": 23.35,
+      "risk": "Watch",
+      "shortage_probability": 0.075,
+      "reorder": 44
+    }
+  ],
+  "channels": [
+    {
+      "sku": "1",
+      "channel": "Market A",
+      "daily_units": 3.860785,
+      "unit_margin": 160.1234
+    },
+    {
+      "sku": "1",
+      "channel": "Market B",
+      "daily_units": 2.541276,
+      "unit_margin": 151.0962
+    },
+    {
+      "sku": "1",
+      "channel": "Market C",
+      "daily_units": 1.771563,
+      "unit_margin": 171.3586
+    },
+    {
+      "sku": "1",
+      "channel": "Quick",
+      "daily_units": 1.478339,
+      "unit_margin": 143.2562
+    },
+    {
+      "sku": "1",
+      "channel": "Web",
+      "daily_units": 4.911505,
+      "unit_margin": 224.7985
+    },
+    {
+      "sku": "10",
+      "channel": "Market A",
+      "daily_units": 1.303242,
+      "unit_margin": 73.1739
+    },
+    {
+      "sku": "10",
+      "channel": "Market B",
+      "daily_units": 0.838608,
+      "unit_margin": 62.1486
+    },
+    {
+      "sku": "10",
+      "channel": "Market C",
+      "daily_units": 0.419304,
+      "unit_margin": 79.0
+    },
+    {
+      "sku": "10",
+      "channel": "Quick",
+      "daily_units": 0.362641,
+      "unit_margin": 66.0312
+    },
+    {
+      "sku": "10",
+      "channel": "Web",
+      "daily_units": 1.47323,
+      "unit_margin": 89.4308
+    },
+    {
+      "sku": "11",
+      "channel": "Market A",
+      "daily_units": 4.013428,
+      "unit_margin": 226.5952
+    },
+    {
+      "sku": "11",
+      "channel": "Market B",
+      "daily_units": 2.472559,
+      "unit_margin": 207.6908
+    },
+    {
+      "sku": "11",
+      "channel": "Market C",
+      "daily_units": 1.994769,
+      "unit_margin": 222.5988
+    },
+    {
+      "sku": "11",
+      "channel": "Quick",
+      "daily_units": 1.481146,
+      "unit_margin": 198.0323
+    },
+    {
+      "sku": "11",
+      "channel": "Web",
+      "daily_units": 5.064564,
+      "unit_margin": 288.4127
+    },
+    {
+      "sku": "12",
+      "channel": "Market A",
+      "daily_units": 2.088977,
+      "unit_margin": 102.1033
+    },
+    {
+      "sku": "12",
+      "channel": "Market B",
+      "daily_units": 1.362376,
+      "unit_margin": 83.8833
+    },
+    {
+      "sku": "12",
+      "channel": "Market C",
+      "daily_units": 1.192079,
+      "unit_margin": 99.5143
+    },
+    {
+      "sku": "12",
+      "channel": "Quick",
+      "daily_units": 0.737954,
+      "unit_margin": 85.5231
+    },
+    {
+      "sku": "12",
+      "channel": "Web",
+      "daily_units": 2.89505,
+      "unit_margin": 140.1216
+    },
+    {
+      "sku": "13",
+      "channel": "Market A",
+      "daily_units": 1.233971,
+      "unit_margin": 111.2083
+    },
+    {
+      "sku": "13",
+      "channel": "Market B",
+      "daily_units": 0.771232,
+      "unit_margin": 94.6667
+    },
+    {
+      "sku": "13",
+      "channel": "Market C",
+      "daily_units": 0.493588,
+      "unit_margin": 119.6042
+    },
+    {
+      "sku": "13",
+      "channel": "Quick",
+      "daily_units": 0.329059,
+      "unit_margin": 97.9688
+    },
+    {
+      "sku": "13",
+      "channel": "Web",
+      "daily_units": 1.316235,
+      "unit_margin": 172.4062
+    },
+    {
+      "sku": "14",
+      "channel": "Market A",
+      "daily_units": 0.638019,
+      "unit_margin": 90.4194
+    },
+    {
+      "sku": "14",
+      "channel": "Market B",
+      "daily_units": 0.31901,
+      "unit_margin": 77.9355
+    },
+    {
+      "sku": "14",
+      "channel": "Market C",
+      "daily_units": 0.257266,
+      "unit_margin": 85.8
+    },
+    {
+      "sku": "14",
+      "channel": "Quick",
+      "daily_units": 0.226394,
+      "unit_margin": 105.1818
+    },
+    {
+      "sku": "14",
+      "channel": "Web",
+      "daily_units": 0.48366,
+      "unit_margin": 117.0851
+    },
+    {
+      "sku": "15",
+      "channel": "Market A",
+      "daily_units": 0.876577,
+      "unit_margin": 49.6667
+    },
+    {
+      "sku": "15",
+      "channel": "Market B",
+      "daily_units": 0.377415,
+      "unit_margin": 37.8065
+    },
+    {
+      "sku": "15",
+      "channel": "Market C",
+      "daily_units": 0.316542,
+      "unit_margin": 53.2692
+    },
+    {
+      "sku": "15",
+      "channel": "Quick",
+      "daily_units": 0.304367,
+      "unit_margin": 40.56
+    },
+    {
+      "sku": "15",
+      "channel": "Web",
+      "daily_units": 0.681782,
+      "unit_margin": 73.4286
+    },
+    {
+      "sku": "16",
+      "channel": "Market A",
+      "daily_units": 3.707001,
+      "unit_margin": 217.7033
+    },
+    {
+      "sku": "16",
+      "channel": "Market B",
+      "daily_units": 2.607257,
+      "unit_margin": 183.9716
+    },
+    {
+      "sku": "16",
+      "channel": "Market C",
+      "daily_units": 2.100634,
+      "unit_margin": 220.5471
+    },
+    {
+      "sku": "16",
+      "channel": "Quick",
+      "daily_units": 1.779361,
+      "unit_margin": 168.4306
+    },
+    {
+      "sku": "16",
+      "channel": "Web",
+      "daily_units": 5.721138,
+      "unit_margin": 284.1058
+    },
+    {
+      "sku": "17",
+      "channel": "Market A",
+      "daily_units": 1.861612,
+      "unit_margin": 103.979
+    },
+    {
+      "sku": "17",
+      "channel": "Market B",
+      "daily_units": 1.158626,
+      "unit_margin": 97.7865
+    },
+    {
+      "sku": "17",
+      "channel": "Market C",
+      "daily_units": 1.002406,
+      "unit_margin": 119.1818
+    },
+    {
+      "sku": "17",
+      "channel": "Quick",
+      "daily_units": 0.572804,
+      "unit_margin": 88.8182
+    },
+    {
+      "sku": "17",
+      "channel": "Web",
+      "daily_units": 2.629689,
+      "unit_margin": 142.9455
+    },
+    {
+      "sku": "18",
+      "channel": "Market A",
+      "daily_units": 1.021192,
+      "unit_margin": 137.1744
+    },
+    {
+      "sku": "18",
+      "channel": "Market B",
+      "daily_units": 1.080564,
+      "unit_margin": 119.1429
+    },
+    {
+      "sku": "18",
+      "channel": "Market C",
+      "daily_units": 0.581842,
+      "unit_margin": 103.9592
+    },
+    {
+      "sku": "18",
+      "channel": "Quick",
+      "daily_units": 0.368104,
+      "unit_margin": 116.7742
+    },
+    {
+      "sku": "18",
+      "channel": "Web",
+      "daily_units": 2.006761,
+      "unit_margin": 193.6686
+    },
+    {
+      "sku": "19",
+      "channel": "Market A",
+      "daily_units": 0.66734,
+      "unit_margin": 61.4615
+    },
+    {
+      "sku": "19",
+      "channel": "Market B",
+      "daily_units": 0.641673,
+      "unit_margin": 76.16
+    },
+    {
+      "sku": "19",
+      "channel": "Market C",
+      "daily_units": 0.346503,
+      "unit_margin": 68.0
+    },
+    {
+      "sku": "19",
+      "channel": "Quick",
+      "daily_units": 0.295169,
+      "unit_margin": 82.2609
+    },
+    {
+      "sku": "19",
+      "channel": "Web",
+      "daily_units": 1.052343,
+      "unit_margin": 103.3415
+    },
+    {
+      "sku": "2",
+      "channel": "Market A",
+      "daily_units": 1.754802,
+      "unit_margin": 104.8707
+    },
+    {
+      "sku": "2",
+      "channel": "Market B",
+      "daily_units": 1.002744,
+      "unit_margin": 103.6071
+    },
+    {
+      "sku": "2",
+      "channel": "Market C",
+      "daily_units": 1.038557,
+      "unit_margin": 100.4943
+    },
+    {
+      "sku": "2",
+      "channel": "Quick",
+      "daily_units": 0.859495,
+      "unit_margin": 105.9167
+    },
+    {
+      "sku": "2",
+      "channel": "Web",
+      "daily_units": 2.18455,
+      "unit_margin": 149.1202
+    },
+    {
+      "sku": "20",
+      "channel": "Market A",
+      "daily_units": 0.600904,
+      "unit_margin": 31.8
+    },
+    {
+      "sku": "20",
+      "channel": "Market B",
+      "daily_units": 0.494077,
+      "unit_margin": 44.2432
+    },
+    {
+      "sku": "20",
+      "channel": "Market C",
+      "daily_units": 0.454016,
+      "unit_margin": 37.4118
+    },
+    {
+      "sku": "20",
+      "channel": "Quick",
+      "daily_units": 0.387249,
+      "unit_margin": 31.4828
+    },
+    {
+      "sku": "20",
+      "channel": "Web",
+      "daily_units": 0.9748,
+      "unit_margin": 70.6575
+    },
+    {
+      "sku": "21",
+      "channel": "Market A",
+      "daily_units": 4.191559,
+      "unit_margin": 121.6697
+    },
+    {
+      "sku": "21",
+      "channel": "Market B",
+      "daily_units": 2.755918,
+      "unit_margin": 98.8
+    },
+    {
+      "sku": "21",
+      "channel": "Market C",
+      "daily_units": 1.820188,
+      "unit_margin": 120.2465
+    },
+    {
+      "sku": "21",
+      "channel": "Quick",
+      "daily_units": 1.653551,
+      "unit_margin": 107.5814
+    },
+    {
+      "sku": "21",
+      "channel": "Web",
+      "daily_units": 6.242475,
+      "unit_margin": 164.8152
+    },
+    {
+      "sku": "22",
+      "channel": "Market A",
+      "daily_units": 1.879315,
+      "unit_margin": 54.6351
+    },
+    {
+      "sku": "22",
+      "channel": "Market B",
+      "daily_units": 1.193619,
+      "unit_margin": 51.0851
+    },
+    {
+      "sku": "22",
+      "channel": "Market C",
+      "daily_units": 0.901563,
+      "unit_margin": 59.1408
+    },
+    {
+      "sku": "22",
+      "channel": "Quick",
+      "daily_units": 0.634904,
+      "unit_margin": 48.06
+    },
+    {
+      "sku": "22",
+      "channel": "Web",
+      "daily_units": 2.755482,
+      "unit_margin": 70.6175
+    },
+    {
+      "sku": "23",
+      "channel": "Market A",
+      "daily_units": 1.453729,
+      "unit_margin": 83.0086
+    },
+    {
+      "sku": "23",
+      "channel": "Market B",
+      "daily_units": 0.902315,
+      "unit_margin": 86.5972
+    },
+    {
+      "sku": "23",
+      "channel": "Market C",
+      "daily_units": 0.802057,
+      "unit_margin": 95.6562
+    },
+    {
+      "sku": "23",
+      "channel": "Quick",
+      "daily_units": 0.576479,
+      "unit_margin": 80.5652
+    },
+    {
+      "sku": "23",
+      "channel": "Web",
+      "daily_units": 1.729436,
+      "unit_margin": 125.558
+    },
+    {
+      "sku": "24",
+      "channel": "Market A",
+      "daily_units": 0.646108,
+      "unit_margin": 27.2453
+    },
+    {
+      "sku": "24",
+      "channel": "Market B",
+      "daily_units": 0.390103,
+      "unit_margin": 22.2188
+    },
+    {
+      "sku": "24",
+      "channel": "Market C",
+      "daily_units": 0.32915,
+      "unit_margin": 17.4815
+    },
+    {
+      "sku": "24",
+      "channel": "Quick",
+      "daily_units": 0.182861,
+      "unit_margin": 13.2
+    },
+    {
+      "sku": "24",
+      "channel": "Web",
+      "daily_units": 1.170309,
+      "unit_margin": 39.9896
+    },
+    {
+      "sku": "25",
+      "channel": "Market A",
+      "daily_units": 0.641214,
+      "unit_margin": 8.9841
+    },
+    {
+      "sku": "25",
+      "channel": "Market B",
+      "daily_units": 0.284984,
+      "unit_margin": 3.9643
+    },
+    {
+      "sku": "25",
+      "channel": "Market C",
+      "daily_units": 0.274806,
+      "unit_margin": -4.5556
+    },
+    {
+      "sku": "25",
+      "channel": "Quick",
+      "daily_units": 0.183204,
+      "unit_margin": 11.6667
+    },
+    {
+      "sku": "25",
+      "channel": "Web",
+      "daily_units": 0.620858,
+      "unit_margin": 12.8033
+    },
+    {
+      "sku": "3",
+      "channel": "Market A",
+      "daily_units": 1.206996,
+      "unit_margin": 143.5155
+    },
+    {
+      "sku": "3",
+      "channel": "Market B",
+      "daily_units": 1.132336,
+      "unit_margin": 126.6703
+    },
+    {
+      "sku": "3",
+      "channel": "Market C",
+      "daily_units": 0.485287,
+      "unit_margin": 137.5128
+    },
+    {
+      "sku": "3",
+      "channel": "Quick",
+      "daily_units": 0.385741,
+      "unit_margin": 110.3226
+    },
+    {
+      "sku": "3",
+      "channel": "Web",
+      "daily_units": 1.60518,
+      "unit_margin": 185.4341
+    },
+    {
+      "sku": "4",
+      "channel": "Market A",
+      "daily_units": 0.470988,
+      "unit_margin": 105.2821
+    },
+    {
+      "sku": "4",
+      "channel": "Market B",
+      "daily_units": 0.543447,
+      "unit_margin": 101.0667
+    },
+    {
+      "sku": "4",
+      "channel": "Market C",
+      "daily_units": 0.301915,
+      "unit_margin": 97.48
+    },
+    {
+      "sku": "4",
+      "channel": "Quick",
+      "daily_units": 0.326068,
+      "unit_margin": 93.2222
+    },
+    {
+      "sku": "4",
+      "channel": "Web",
+      "daily_units": 1.098971,
+      "unit_margin": 110.7582
+    },
+    {
+      "sku": "5",
+      "channel": "Market A",
+      "daily_units": 0.684613,
+      "unit_margin": 60.3269
+    },
+    {
+      "sku": "5",
+      "channel": "Market B",
+      "daily_units": 0.552957,
+      "unit_margin": 70.6905
+    },
+    {
+      "sku": "5",
+      "channel": "Market C",
+      "daily_units": 0.276478,
+      "unit_margin": 58.0952
+    },
+    {
+      "sku": "5",
+      "channel": "Quick",
+      "daily_units": 0.315975,
+      "unit_margin": 59.8333
+    },
+    {
+      "sku": "5",
+      "channel": "Web",
+      "daily_units": 0.763607,
+      "unit_margin": 110.3448
+    },
+    {
+      "sku": "6",
+      "channel": "Market A",
+      "daily_units": 7.266277,
+      "unit_margin": 179.6293
+    },
+    {
+      "sku": "6",
+      "channel": "Market B",
+      "daily_units": 4.560215,
+      "unit_margin": 156.6016
+    },
+    {
+      "sku": "6",
+      "channel": "Market C",
+      "daily_units": 3.069376,
+      "unit_margin": 182.6163
+    },
+    {
+      "sku": "6",
+      "channel": "Quick",
+      "daily_units": 2.843871,
+      "unit_margin": 144.837
+    },
+    {
+      "sku": "6",
+      "channel": "Web",
+      "daily_units": 9.872114,
+      "unit_margin": 246.6726
+    },
+    {
+      "sku": "7",
+      "channel": "Market A",
+      "daily_units": 3.056431,
+      "unit_margin": 84.3251
+    },
+    {
+      "sku": "7",
+      "channel": "Market B",
+      "daily_units": 2.326913,
+      "unit_margin": 69.8919
+    },
+    {
+      "sku": "7",
+      "channel": "Market C",
+      "daily_units": 1.635128,
+      "unit_margin": 84.0154
+    },
+    {
+      "sku": "7",
+      "channel": "Quick",
+      "daily_units": 1.446459,
+      "unit_margin": 70.1478
+    },
+    {
+      "sku": "7",
+      "channel": "Web",
+      "daily_units": 4.201021,
+      "unit_margin": 124.3024
+    },
+    {
+      "sku": "8",
+      "channel": "Market A",
+      "daily_units": 2.404073,
+      "unit_margin": 164.7795
+    },
+    {
+      "sku": "8",
+      "channel": "Market B",
+      "daily_units": 1.306829,
+      "unit_margin": 149.3868
+    },
+    {
+      "sku": "8",
+      "channel": "Market C",
+      "daily_units": 0.887658,
+      "unit_margin": 158.0417
+    },
+    {
+      "sku": "8",
+      "channel": "Quick",
+      "daily_units": 0.715058,
+      "unit_margin": 131.6034
+    },
+    {
+      "sku": "8",
+      "channel": "Web",
+      "daily_units": 3.328716,
+      "unit_margin": 216.6148
+    },
+    {
+      "sku": "9",
+      "channel": "Market A",
+      "daily_units": 1.047651,
+      "unit_margin": 70.3763
+    },
+    {
+      "sku": "9",
+      "channel": "Market B",
+      "daily_units": 0.540723,
+      "unit_margin": 71.7708
+    },
+    {
+      "sku": "9",
+      "channel": "Market C",
+      "daily_units": 0.484398,
+      "unit_margin": 70.3023
+    },
+    {
+      "sku": "9",
+      "channel": "Quick",
+      "daily_units": 0.428072,
+      "unit_margin": 63.1579
+    },
+    {
+      "sku": "9",
+      "channel": "Web",
+      "daily_units": 1.610903,
+      "unit_margin": 113.8601
+    }
+  ],
+  "replay": [
+    {
+      "policy": "optimized",
+      "contribution": 288323.71,
+      "fill_rate": 0.700037,
+      "served": 1867,
+      "unfilled": 800
+    },
+    {
+      "policy": "proportional",
+      "contribution": 279089.33,
+      "fill_rate": 0.707912,
+      "served": 1888,
+      "unfilled": 779
+    },
+    {
+      "policy": "equal",
+      "contribution": 236932.47,
+      "fill_rate": 0.640045,
+      "served": 1707,
+      "unfilled": 960
+    }
+  ],
+  "replay_stock": 1942,
+  "replay_demand": 2667,
+  "replay_decisions": [
+    {
+      "sku": "1",
+      "policy": "optimized",
+      "stock": 153,
+      "allocation": {
+        "Market A": 42,
+        "Market B": 20,
+        "Market C": 17,
+        "Quick": 7,
+        "Web": 67
+      }
+    },
+    {
+      "sku": "1",
+      "policy": "proportional",
+      "stock": 153,
+      "allocation": {
+        "Market A": 40,
+        "Market B": 24,
+        "Market C": 20,
+        "Quick": 15,
+        "Web": 54
+      }
+    },
+    {
+      "sku": "1",
+      "policy": "equal",
+      "stock": 153,
+      "allocation": {
+        "Market A": 31,
+        "Market B": 31,
+        "Market C": 31,
+        "Quick": 30,
+        "Web": 30
+      }
+    },
+    {
+      "sku": "10",
+      "policy": "optimized",
+      "stock": 45,
+      "allocation": {
+        "Market A": 13,
+        "Market B": 5,
+        "Market C": 4,
+        "Quick": 2,
+        "Web": 21
+      }
+    },
+    {
+      "sku": "10",
+      "policy": "proportional",
+      "stock": 45,
+      "allocation": {
+        "Market A": 12,
+        "Market B": 8,
+        "Market C": 5,
+        "Quick": 4,
+        "Web": 16
+      }
+    },
+    {
+      "sku": "10",
+      "policy": "equal",
+      "stock": 45,
+      "allocation": {
+        "Market A": 9,
+        "Market B": 9,
+        "Market C": 9,
+        "Quick": 9,
+        "Web": 9
+      }
+    },
+    {
+      "sku": "11",
+      "policy": "optimized",
+      "stock": 157,
+      "allocation": {
+        "Market A": 41,
+        "Market B": 25,
+        "Market C": 19,
+        "Quick": 6,
+        "Web": 66
+      }
+    },
+    {
+      "sku": "11",
+      "policy": "proportional",
+      "stock": 157,
+      "allocation": {
+        "Market A": 42,
+        "Market B": 29,
+        "Market C": 19,
+        "Quick": 14,
+        "Web": 53
+      }
+    },
+    {
+      "sku": "11",
+      "policy": "equal",
+      "stock": 157,
+      "allocation": {
+        "Market A": 32,
+        "Market B": 32,
+        "Market C": 31,
+        "Quick": 31,
+        "Web": 31
+      }
+    },
+    {
+      "sku": "12",
+      "policy": "optimized",
+      "stock": 86,
+      "allocation": {
+        "Market A": 23,
+        "Market B": 6,
+        "Market C": 10,
+        "Quick": 5,
+        "Web": 42
+      }
+    },
+    {
+      "sku": "12",
+      "policy": "proportional",
+      "stock": 86,
+      "allocation": {
+        "Market A": 20,
+        "Market B": 14,
+        "Market C": 12,
+        "Quick": 7,
+        "Web": 33
+      }
+    },
+    {
+      "sku": "12",
+      "policy": "equal",
+      "stock": 86,
+      "allocation": {
+        "Market A": 18,
+        "Market B": 17,
+        "Market C": 17,
+        "Quick": 17,
+        "Web": 17
+      }
+    },
+    {
+      "sku": "13",
+      "policy": "optimized",
+      "stock": 48,
+      "allocation": {
+        "Market A": 14,
+        "Market B": 7,
+        "Market C": 5,
+        "Quick": 2,
+        "Web": 20
+      }
+    },
+    {
+      "sku": "13",
+      "policy": "proportional",
+      "stock": 48,
+      "allocation": {
+        "Market A": 13,
+        "Market B": 10,
+        "Market C": 6,
+        "Quick": 4,
+        "Web": 15
+      }
+    },
+    {
+      "sku": "13",
+      "policy": "equal",
+      "stock": 48,
+      "allocation": {
+        "Market A": 10,
+        "Market B": 10,
+        "Market C": 10,
+        "Quick": 9,
+        "Web": 9
+      }
+    },
+    {
+      "sku": "14",
+      "policy": "optimized",
+      "stock": 23,
+      "allocation": {
+        "Market A": 8,
+        "Market B": 3,
+        "Market C": 3,
+        "Quick": 2,
+        "Web": 7
+      }
+    },
+    {
+      "sku": "14",
+      "policy": "proportional",
+      "stock": 23,
+      "allocation": {
+        "Market A": 7,
+        "Market B": 4,
+        "Market C": 3,
+        "Quick": 3,
+        "Web": 6
+      }
+    },
+    {
+      "sku": "14",
+      "policy": "equal",
+      "stock": 23,
+      "allocation": {
+        "Market A": 5,
+        "Market B": 5,
+        "Market C": 5,
+        "Quick": 4,
+        "Web": 4
+      }
+    },
+    {
+      "sku": "15",
+      "policy": "optimized",
+      "stock": 24,
+      "allocation": {
+        "Market A": 8,
+        "Market B": 2,
+        "Market C": 3,
+        "Quick": 2,
+        "Web": 9
+      }
+    },
+    {
+      "sku": "15",
+      "policy": "proportional",
+      "stock": 24,
+      "allocation": {
+        "Market A": 8,
+        "Market B": 4,
+        "Market C": 3,
+        "Quick": 2,
+        "Web": 7
+      }
+    },
+    {
+      "sku": "15",
+      "policy": "equal",
+      "stock": 24,
+      "allocation": {
+        "Market A": 5,
+        "Market B": 5,
+        "Market C": 5,
+        "Quick": 5,
+        "Web": 4
+      }
+    },
+    {
+      "sku": "16",
+      "policy": "optimized",
+      "stock": 155,
+      "allocation": {
+        "Market A": 41,
+        "Market B": 13,
+        "Market C": 20,
+        "Quick": 8,
+        "Web": 73
+      }
+    },
+    {
+      "sku": "16",
+      "policy": "proportional",
+      "stock": 155,
+      "allocation": {
+        "Market A": 37,
+        "Market B": 25,
+        "Market C": 18,
+        "Quick": 18,
+        "Web": 57
+      }
+    },
+    {
+      "sku": "16",
+      "policy": "equal",
+      "stock": 155,
+      "allocation": {
+        "Market A": 31,
+        "Market B": 31,
+        "Market C": 31,
+        "Quick": 31,
+        "Web": 31
+      }
+    },
+    {
+      "sku": "17",
+      "policy": "optimized",
+      "stock": 66,
+      "allocation": {
+        "Market A": 18,
+        "Market B": 6,
+        "Market C": 8,
+        "Quick": 3,
+        "Web": 31
+      }
+    },
+    {
+      "sku": "17",
+      "policy": "proportional",
+      "stock": 66,
+      "allocation": {
+        "Market A": 18,
+        "Market B": 10,
+        "Market C": 7,
+        "Quick": 6,
+        "Web": 25
+      }
+    },
+    {
+      "sku": "17",
+      "policy": "equal",
+      "stock": 66,
+      "allocation": {
+        "Market A": 14,
+        "Market B": 13,
+        "Market C": 13,
+        "Quick": 13,
+        "Web": 13
+      }
+    },
+    {
+      "sku": "18",
+      "policy": "optimized",
+      "stock": 52,
+      "allocation": {
+        "Market A": 12,
+        "Market B": 11,
+        "Market C": 3,
+        "Quick": 2,
+        "Web": 24
+      }
+    },
+    {
+      "sku": "18",
+      "policy": "proportional",
+      "stock": 52,
+      "allocation": {
+        "Market A": 12,
+        "Market B": 11,
+        "Market C": 6,
+        "Quick": 4,
+        "Web": 19
+      }
+    },
+    {
+      "sku": "18",
+      "policy": "equal",
+      "stock": 52,
+      "allocation": {
+        "Market A": 11,
+        "Market B": 11,
+        "Market C": 10,
+        "Quick": 10,
+        "Web": 10
+      }
+    },
+    {
+      "sku": "19",
+      "policy": "optimized",
+      "stock": 30,
+      "allocation": {
+        "Market A": 6,
+        "Market B": 6,
+        "Market C": 2,
+        "Quick": 3,
+        "Web": 13
+      }
+    },
+    {
+      "sku": "19",
+      "policy": "proportional",
+      "stock": 30,
+      "allocation": {
+        "Market A": 8,
+        "Market B": 6,
+        "Market C": 3,
+        "Quick": 3,
+        "Web": 10
+      }
+    },
+    {
+      "sku": "19",
+      "policy": "equal",
+      "stock": 30,
+      "allocation": {
+        "Market A": 6,
+        "Market B": 6,
+        "Market C": 6,
+        "Quick": 6,
+        "Web": 6
+      }
+    },
+    {
+      "sku": "2",
+      "policy": "optimized",
+      "stock": 71,
+      "allocation": {
+        "Market A": 21,
+        "Market B": 9,
+        "Market C": 4,
+        "Quick": 7,
+        "Web": 30
+      }
+    },
+    {
+      "sku": "2",
+      "policy": "proportional",
+      "stock": 71,
+      "allocation": {
+        "Market A": 19,
+        "Market B": 10,
+        "Market C": 10,
+        "Quick": 9,
+        "Web": 23
+      }
+    },
+    {
+      "sku": "2",
+      "policy": "equal",
+      "stock": 71,
+      "allocation": {
+        "Market A": 15,
+        "Market B": 14,
+        "Market C": 14,
+        "Quick": 14,
+        "Web": 14
+      }
+    },
+    {
+      "sku": "20",
+      "policy": "optimized",
+      "stock": 25,
+      "allocation": {
+        "Market A": 5,
+        "Market B": 4,
+        "Market C": 2,
+        "Quick": 2,
+        "Web": 12
+      }
+    },
+    {
+      "sku": "20",
+      "policy": "proportional",
+      "stock": 25,
+      "allocation": {
+        "Market A": 6,
+        "Market B": 5,
+        "Market C": 3,
+        "Quick": 3,
+        "Web": 8
+      }
+    },
+    {
+      "sku": "20",
+      "policy": "equal",
+      "stock": 25,
+      "allocation": {
+        "Market A": 5,
+        "Market B": 5,
+        "Market C": 5,
+        "Quick": 5,
+        "Web": 5
+      }
+    },
+    {
+      "sku": "21",
+      "policy": "optimized",
+      "stock": 158,
+      "allocation": {
+        "Market A": 43,
+        "Market B": 12,
+        "Market C": 19,
+        "Quick": 10,
+        "Web": 74
+      }
+    },
+    {
+      "sku": "21",
+      "policy": "proportional",
+      "stock": 158,
+      "allocation": {
+        "Market A": 38,
+        "Market B": 28,
+        "Market C": 17,
+        "Quick": 16,
+        "Web": 59
+      }
+    },
+    {
+      "sku": "21",
+      "policy": "equal",
+      "stock": 158,
+      "allocation": {
+        "Market A": 32,
+        "Market B": 32,
+        "Market C": 32,
+        "Quick": 31,
+        "Web": 31
+      }
+    },
+    {
+      "sku": "22",
+      "policy": "optimized",
+      "stock": 68,
+      "allocation": {
+        "Market A": 20,
+        "Market B": 11,
+        "Market C": 6,
+        "Quick": 3,
+        "Web": 28
+      }
+    },
+    {
+      "sku": "22",
+      "policy": "proportional",
+      "stock": 68,
+      "allocation": {
+        "Market A": 18,
+        "Market B": 12,
+        "Market C": 7,
+        "Quick": 6,
+        "Web": 25
+      }
+    },
+    {
+      "sku": "22",
+      "policy": "equal",
+      "stock": 68,
+      "allocation": {
+        "Market A": 14,
+        "Market B": 14,
+        "Market C": 14,
+        "Quick": 13,
+        "Web": 13
+      }
+    },
+    {
+      "sku": "23",
+      "policy": "optimized",
+      "stock": 60,
+      "allocation": {
+        "Market A": 15,
+        "Market B": 9,
+        "Market C": 9,
+        "Quick": 4,
+        "Web": 23
+      }
+    },
+    {
+      "sku": "23",
+      "policy": "proportional",
+      "stock": 60,
+      "allocation": {
+        "Market A": 17,
+        "Market B": 10,
+        "Market C": 8,
+        "Quick": 7,
+        "Web": 18
+      }
+    },
+    {
+      "sku": "23",
+      "policy": "equal",
+      "stock": 60,
+      "allocation": {
+        "Market A": 12,
+        "Market B": 12,
+        "Market C": 12,
+        "Quick": 12,
+        "Web": 12
+      }
+    },
+    {
+      "sku": "24",
+      "policy": "optimized",
+      "stock": 27,
+      "allocation": {
+        "Market A": 6,
+        "Market B": 2,
+        "Market C": 2,
+        "Quick": 1,
+        "Web": 16
+      }
+    },
+    {
+      "sku": "24",
+      "policy": "proportional",
+      "stock": 27,
+      "allocation": {
+        "Market A": 6,
+        "Market B": 5,
+        "Market C": 3,
+        "Quick": 2,
+        "Web": 11
+      }
+    },
+    {
+      "sku": "24",
+      "policy": "equal",
+      "stock": 27,
+      "allocation": {
+        "Market A": 6,
+        "Market B": 6,
+        "Market C": 5,
+        "Quick": 5,
+        "Web": 5
+      }
+    },
+    {
+      "sku": "25",
+      "policy": "optimized",
+      "stock": 23,
+      "allocation": {
+        "Market A": 6,
+        "Market B": 2,
+        "Market C": 2,
+        "Quick": 3,
+        "Web": 10
+      }
+    },
+    {
+      "sku": "25",
+      "policy": "proportional",
+      "stock": 23,
+      "allocation": {
+        "Market A": 7,
+        "Market B": 4,
+        "Market C": 3,
+        "Quick": 2,
+        "Web": 7
+      }
+    },
+    {
+      "sku": "25",
+      "policy": "equal",
+      "stock": 23,
+      "allocation": {
+        "Market A": 5,
+        "Market B": 5,
+        "Market C": 5,
+        "Quick": 4,
+        "Web": 4
+      }
+    },
+    {
+      "sku": "3",
+      "policy": "optimized",
+      "stock": 54,
+      "allocation": {
+        "Market A": 13,
+        "Market B": 10,
+        "Market C": 6,
+        "Quick": 3,
+        "Web": 22
+      }
+    },
+    {
+      "sku": "3",
+      "policy": "proportional",
+      "stock": 54,
+      "allocation": {
+        "Market A": 14,
+        "Market B": 11,
+        "Market C": 6,
+        "Quick": 5,
+        "Web": 18
+      }
+    },
+    {
+      "sku": "3",
+      "policy": "equal",
+      "stock": 54,
+      "allocation": {
+        "Market A": 11,
+        "Market B": 11,
+        "Market C": 11,
+        "Quick": 11,
+        "Web": 10
+      }
+    },
+    {
+      "sku": "4",
+      "policy": "optimized",
+      "stock": 30,
+      "allocation": {
+        "Market A": 6,
+        "Market B": 5,
+        "Market C": 2,
+        "Quick": 2,
+        "Web": 15
+      }
+    },
+    {
+      "sku": "4",
+      "policy": "proportional",
+      "stock": 30,
+      "allocation": {
+        "Market A": 5,
+        "Market B": 6,
+        "Market C": 3,
+        "Quick": 3,
+        "Web": 13
+      }
+    },
+    {
+      "sku": "4",
+      "policy": "equal",
+      "stock": 30,
+      "allocation": {
+        "Market A": 6,
+        "Market B": 6,
+        "Market C": 6,
+        "Quick": 6,
+        "Web": 6
+      }
+    },
+    {
+      "sku": "5",
+      "policy": "optimized",
+      "stock": 23,
+      "allocation": {
+        "Market A": 6,
+        "Market B": 5,
+        "Market C": 2,
+        "Quick": 1,
+        "Web": 9
+      }
+    },
+    {
+      "sku": "5",
+      "policy": "proportional",
+      "stock": 23,
+      "allocation": {
+        "Market A": 6,
+        "Market B": 5,
+        "Market C": 3,
+        "Quick": 2,
+        "Web": 7
+      }
+    },
+    {
+      "sku": "5",
+      "policy": "equal",
+      "stock": 23,
+      "allocation": {
+        "Market A": 5,
+        "Market B": 5,
+        "Market C": 5,
+        "Quick": 4,
+        "Web": 4
+      }
+    },
+    {
+      "sku": "6",
+      "policy": "optimized",
+      "stock": 295,
+      "allocation": {
+        "Market A": 84,
+        "Market B": 26,
+        "Market C": 38,
+        "Quick": 13,
+        "Web": 134
+      }
+    },
+    {
+      "sku": "6",
+      "policy": "proportional",
+      "stock": 295,
+      "allocation": {
+        "Market A": 75,
+        "Market B": 52,
+        "Market C": 34,
+        "Quick": 30,
+        "Web": 104
+      }
+    },
+    {
+      "sku": "6",
+      "policy": "equal",
+      "stock": 295,
+      "allocation": {
+        "Market A": 59,
+        "Market B": 59,
+        "Market C": 59,
+        "Quick": 59,
+        "Web": 59
+      }
+    },
+    {
+      "sku": "7",
+      "policy": "optimized",
+      "stock": 132,
+      "allocation": {
+        "Market A": 31,
+        "Market B": 15,
+        "Market C": 18,
+        "Quick": 6,
+        "Web": 62
+      }
+    },
+    {
+      "sku": "7",
+      "policy": "proportional",
+      "stock": 132,
+      "allocation": {
+        "Market A": 30,
+        "Market B": 24,
+        "Market C": 16,
+        "Quick": 14,
+        "Web": 48
+      }
+    },
+    {
+      "sku": "7",
+      "policy": "equal",
+      "stock": 132,
+      "allocation": {
+        "Market A": 27,
+        "Market B": 27,
+        "Market C": 26,
+        "Quick": 26,
+        "Web": 26
+      }
+    },
+    {
+      "sku": "8",
+      "policy": "optimized",
+      "stock": 90,
+      "allocation": {
+        "Market A": 25,
+        "Market B": 11,
+        "Market C": 7,
+        "Quick": 4,
+        "Web": 43
+      }
+    },
+    {
+      "sku": "8",
+      "policy": "proportional",
+      "stock": 90,
+      "allocation": {
+        "Market A": 24,
+        "Market B": 14,
+        "Market C": 9,
+        "Quick": 8,
+        "Web": 35
+      }
+    },
+    {
+      "sku": "8",
+      "policy": "equal",
+      "stock": 90,
+      "allocation": {
+        "Market A": 18,
+        "Market B": 18,
+        "Market C": 18,
+        "Quick": 18,
+        "Web": 18
+      }
+    },
+    {
+      "sku": "9",
+      "policy": "optimized",
+      "stock": 47,
+      "allocation": {
+        "Market A": 10,
+        "Market B": 5,
+        "Market C": 5,
+        "Quick": 3,
+        "Web": 24
+      }
+    },
+    {
+      "sku": "9",
+      "policy": "proportional",
+      "stock": 47,
+      "allocation": {
+        "Market A": 11,
+        "Market B": 6,
+        "Market C": 6,
+        "Quick": 5,
+        "Web": 19
+      }
+    },
+    {
+      "sku": "9",
+      "policy": "equal",
+      "stock": 47,
+      "allocation": {
+        "Market A": 10,
+        "Market B": 10,
+        "Market C": 9,
+        "Quick": 9,
+        "Web": 9
+      }
+    }
+  ]
+}

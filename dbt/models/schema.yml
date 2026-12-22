@@ -1,0 +1,51 @@
+version: 2
+
+sources:
+  - name: atlas
+    schema: atlas
+    description: Full snapshots from the Stockroom Atlas CSV loader.
+    tables:
+      - name: fact_daily
+        description: Dispatch and spend by date, SKU and channel. Missing combinations count as zero.
+        columns:
+          - name: day
+            data_tests: [not_null]
+          - name: units
+            data_tests: [not_null]
+      - name: dim_date
+        columns:
+          - name: day
+            data_tests: [unique, not_null]
+      - name: dim_product
+        description: One current stock snapshot per SKU.
+        columns:
+          - name: sku
+            data_tests: [unique, not_null]
+      - name: dim_channel
+        columns:
+          - name: channel
+            data_tests: [unique, not_null]
+
+models:
+  - name: stg_weekly
+    description: Aggregate sparse daily observations to each observed SKU, channel and Monday.
+  - name: fct_weekly
+    description: Weekly financials including partial weeks. Only changed keys are rewritten.
+    columns:
+      - name: week_start
+        data_tests: [not_null]
+      - name: sku
+        data_tests: [not_null]
+      - name: channel
+        data_tests: [not_null]
+      - name: cm2
+        description: Revenue less cost and advertising, in INR. Negative values are retained.
+        data_tests: [not_null]
+  - name: mart_channel_shift
+    description: Compare consecutive four-week periods of complete Monday to Sunday weeks per SKU and channel.
+    columns:
+      - name: cm2_change
+        description: Change in after-ad contribution in INR between the two periods.
+        data_tests: [not_null]
+      - name: cm2_per_unit
+        description: Current four-week CM2 divided by total dispatched units. Null for zero dispatch.

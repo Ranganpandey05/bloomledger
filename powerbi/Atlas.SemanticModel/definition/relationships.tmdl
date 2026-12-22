@@ -1,0 +1,3 @@
+relationship e2d14438-28bd-4d8b-b2af-5f494bc9c9d1
+	fromColumn: Daily.SKU
+	toColumn: Catalog.SKU

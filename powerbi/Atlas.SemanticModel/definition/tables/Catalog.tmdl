@@ -1,0 +1,73 @@
+table Catalog
+
+	measure 'On hand' = SUM ( Catalog[Stock] )
+		formatString: #,##0
+
+	measure 'Lead time' = SELECTEDVALUE ( Catalog[Lead days] )
+		formatString: #,##0
+
+	measure 'Units per day' =
+			VAR Cutoff = [As of]
+			VAR StartDate = CALCULATE ( MIN ( Daily[Date] ), REMOVEFILTERS () )
+			VAR DaysInScope = MIN ( 28, INT ( Cutoff - StartDate ) + 1 )
+			VAR Volume =
+			    CALCULATE (
+			        [Dispatched],
+			        REMOVEFILTERS ( Daily[Month], Daily[Channel] ),
+			        Daily[Date] > Cutoff - DaysInScope
+			    )
+			RETURN DIVIDE ( COALESCE ( Volume, 0 ), DaysInScope )
+		formatString: #,##0.0
+
+	measure 'Cover days' = IF ( HASONEVALUE ( Catalog[SKU] ), DIVIDE ( [On hand], [Units per day] ) )
+		formatString: #,##0.0
+
+	measure 'Lead demand' = SUMX ( VALUES ( Catalog[SKU] ), ROUNDUP ( [Units per day] * [Lead time], 0 ) )
+		formatString: #,##0
+
+	measure 'Shortfall' = SUMX ( VALUES ( Catalog[SKU] ), MAX ( 0, [Lead demand] - [On hand] ) )
+		formatString: #,##0
+
+	measure 'At risk' = SUMX ( VALUES ( Catalog[SKU] ), IF ( [Shortfall] > 0, 1, 0 ) )
+		formatString: #,##0
+
+	column 'SKU'
+		dataType: string
+		isKey
+		summarizeBy: none
+		sourceColumn: sku
+
+	column 'Product'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: product
+
+	column 'Category'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: category
+
+	column 'Stock'
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: stock
+
+	column 'Lead days'
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: lead_days
+
+	partition Catalog = m
+		mode: import
+		source =
+				let
+				    FilePath = Text.TrimEnd(DataFolder, {"\", "/"}) & "\catalog.csv",
+				    Source = Csv.Document(File.Contents(FilePath), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"sku", type text}, {"product", type text}, {"category", type text}, {"stock", Int64.Type}, {"lead_days", Int64.Type}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

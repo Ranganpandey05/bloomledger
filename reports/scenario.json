@@ -1,0 +1,113 @@
+{
+  "sku": "6",
+  "stock": 500,
+  "surge": 1.25,
+  "delay": 7,
+  "floor": 0.3,
+  "seed": 42,
+  "model": "ridge",
+  "horizon_days": 21,
+  "draws": 1000,
+  "expected_demand": 724.81,
+  "floor_feasible": true,
+  "shortage_probability": 1.0,
+  "channels": [
+    {
+      "channel": "Market A",
+      "unit_margin": 179.6293,
+      "daily_units": 7.266277,
+      "demand": 190.74,
+      "minimum": 58
+    },
+    {
+      "channel": "Market B",
+      "unit_margin": 156.6016,
+      "daily_units": 4.560215,
+      "demand": 119.71,
+      "minimum": 36
+    },
+    {
+      "channel": "Market C",
+      "unit_margin": 182.6163,
+      "daily_units": 3.069376,
+      "demand": 80.57,
+      "minimum": 25
+    },
+    {
+      "channel": "Quick",
+      "unit_margin": 144.837,
+      "daily_units": 2.843871,
+      "demand": 74.65,
+      "minimum": 23
+    },
+    {
+      "channel": "Web",
+      "unit_margin": 246.6726,
+      "daily_units": 9.872114,
+      "demand": 259.14,
+      "minimum": 78
+    }
+  ],
+  "policies": [
+    {
+      "policy": "optimized",
+      "allocation": {
+        "Market A": 134,
+        "Market B": 36,
+        "Market C": 58,
+        "Quick": 23,
+        "Web": 249
+      },
+      "floor_met": true,
+      "contribution": 104348.83,
+      "p10_contribution": 102092.39,
+      "win_probability": 0.999,
+      "p10_delta": 3772.39,
+      "mean_delta": 6042.2,
+      "fill_rate": 0.687268,
+      "unfilled": 226.21,
+      "served": 497.12,
+      "unused": 2.88
+    },
+    {
+      "policy": "proportional",
+      "allocation": {
+        "Market A": 132,
+        "Market B": 82,
+        "Market C": 56,
+        "Quick": 51,
+        "Web": 179
+      },
+      "floor_met": true,
+      "contribution": 98306.63,
+      "p10_contribution": 98320.0,
+      "win_probability": 0.0,
+      "p10_delta": 0.0,
+      "mean_delta": 0.0,
+      "fill_rate": 0.691149,
+      "unfilled": 223.4,
+      "served": 499.92,
+      "unused": 0.08
+    },
+    {
+      "policy": "equal",
+      "allocation": {
+        "Market A": 100,
+        "Market B": 100,
+        "Market C": 100,
+        "Quick": 100,
+        "Web": 100
+      },
+      "floor_met": true,
+      "contribution": 83746.94,
+      "p10_contribution": 80750.47,
+      "win_probability": 0.0,
+      "p10_delta": -17499.62,
+      "mean_delta": -14559.69,
+      "fill_rate": 0.628785,
+      "unfilled": 268.51,
+      "served": 454.81,
+      "unused": 45.19
+    }
+  ]
+}

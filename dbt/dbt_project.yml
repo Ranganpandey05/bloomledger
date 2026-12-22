@@ -1,0 +1,9 @@
+name: stockroom_atlas
+version: '1.0.0'
+config-version: 2
+profile: stockroom_atlas
+model-paths: ["models"]
+test-paths: ["tests"]
+models:
+  stockroom_atlas:
+    +materialized: view
