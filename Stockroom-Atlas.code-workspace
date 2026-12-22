@@ -1,0 +1,9 @@
+{
+  "folders":[{"name":"Stockroom Atlas","path":"."}],
+  "settings":{"python.defaultInterpreterPath":"${workspaceFolder}/.venv","files.exclude":{"**/node_modules":true,"**/__pycache__":true,".venv":true}},
+  "tasks":{"version":"2.0.0","tasks":[
+    {"label":"Atlas API","type":"process","command":"python","windows":{"command":"${workspaceFolder}\\.venv\\Scripts\\python.exe"},"args":["-m","uvicorn","atlas.api:app","--host","127.0.0.1","--port","8050"],"problemMatcher":[]},
+    {"label":"Test analytics","type":"process","command":"python","windows":{"command":"${workspaceFolder}\\.venv\\Scripts\\python.exe"},"args":["-m","pytest","-q"],"group":"test","problemMatcher":[]},
+    {"label":"Build offline app","type":"shell","command":"npm run build","windows":{"command":"npm.cmd run build"},"group":"build","problemMatcher":[]}
+  ]}
+}

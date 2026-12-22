@@ -1,0 +1,27 @@
+{
+  "name": "stockroom-atlas",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc --noEmit && node web/build.mjs",
+    "test": "tsx --test web/*.test.ts",
+    "start": "python -m http.server 8040 --bind 127.0.0.1"
+  },
+  "dependencies": {
+    "lucide-react": "^0.562.0",
+    "papaparse": "^5.5.3",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24",
+    "@types/papaparse": "^5",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "esbuild": "^0.27.0",
+    "prettier": "^3.10.3",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.0"
+  }
+}
