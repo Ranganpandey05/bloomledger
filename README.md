@@ -4,7 +4,7 @@
 
 In this fictional retail case, Market B brought in ₹61,804 more net sales in Q2 2026. After product costs, fees and shipping, only ₹17,410 of that increase remained. The channel spent an additional ₹1,59,737 on ads. Quarterly contribution after ads went from **+₹85,048 to −₹57,279**.
 
-[One-page decision memo](reports/Decision-Memo.pdf) · [Weekly Excel review](reports/Weekly-Review.xlsx) · [Methods and limits](METHODS.md)
+**[Open the live dashboard](https://ranganpandey05.github.io/bloomledger/)** · [One-page decision memo](reports/Decision-Memo.pdf) · [Weekly Excel review](reports/Weekly-Review.xlsx) · [Methods and limits](METHODS.md)
 
 <img src="case.png" alt="Market B monthly contribution was positive from January to March and negative from April to June. The Q2 loss totaled 57,279 rupees." width="540">
 
