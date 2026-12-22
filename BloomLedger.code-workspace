@@ -1,0 +1,8 @@
+{
+  "folders": [{"path": "."}],
+  "settings": {"files.exclude": {"**/__pycache__": true}},
+  "tasks": {"version":"2.0.0","tasks":[
+    {"label":"Rebuild reports","type":"process","command":"python","args":["build.py"],"group":{"kind":"build","isDefault":true},"problemMatcher":[]},
+    {"label":"Check reports","type":"process","command":"python","args":["-m","unittest","discover","-s","tests","-v"],"group":"test","problemMatcher":[]}
+  ]}
+}
