@@ -1,0 +1,902 @@
+[
+  {
+    "month": "2025-01-01",
+    "channel": "Market A",
+    "units": 1084,
+    "net_sales": 405040,
+    "variable_cost": 267203,
+    "ads": 90300,
+    "cm2": 47537,
+    "change_cm2": null
+  },
+  {
+    "month": "2025-01-01",
+    "channel": "Market B",
+    "units": 706,
+    "net_sales": 276276,
+    "variable_cost": 189118,
+    "ads": 63296,
+    "cm2": 23862,
+    "change_cm2": null
+  },
+  {
+    "month": "2025-01-01",
+    "channel": "Market C",
+    "units": 469,
+    "net_sales": 181911,
+    "variable_cost": 117503,
+    "ads": 39985,
+    "cm2": 24423,
+    "change_cm2": null
+  },
+  {
+    "month": "2025-01-01",
+    "channel": "Quick",
+    "units": 416,
+    "net_sales": 158839,
+    "variable_cost": 113547,
+    "ads": 32180,
+    "cm2": 13112,
+    "change_cm2": null
+  },
+  {
+    "month": "2025-01-01",
+    "channel": "Web",
+    "units": 1465,
+    "net_sales": 549242,
+    "variable_cost": 281530,
+    "ads": 137524,
+    "cm2": 130188,
+    "change_cm2": null
+  },
+  {
+    "month": "2025-02-01",
+    "channel": "Market A",
+    "units": 1002,
+    "net_sales": 383612,
+    "variable_cost": 253662,
+    "ads": 83140,
+    "cm2": 46810,
+    "change_cm2": -727
+  },
+  {
+    "month": "2025-02-01",
+    "channel": "Market B",
+    "units": 604,
+    "net_sales": 237693,
+    "variable_cost": 163656,
+    "ads": 58970,
+    "cm2": 15067,
+    "change_cm2": -8795
+  },
+  {
+    "month": "2025-02-01",
+    "channel": "Market C",
+    "units": 469,
+    "net_sales": 173659,
+    "variable_cost": 113808,
+    "ads": 37944,
+    "cm2": 21907,
+    "change_cm2": -2516
+  },
+  {
+    "month": "2025-02-01",
+    "channel": "Quick",
+    "units": 385,
+    "net_sales": 149879,
+    "variable_cost": 107437,
+    "ads": 29703,
+    "cm2": 12739,
+    "change_cm2": -373
+  },
+  {
+    "month": "2025-02-01",
+    "channel": "Web",
+    "units": 1410,
+    "net_sales": 532442,
+    "variable_cost": 275229,
+    "ads": 128324,
+    "cm2": 128889,
+    "change_cm2": -1299
+  },
+  {
+    "month": "2025-03-01",
+    "channel": "Market A",
+    "units": 1114,
+    "net_sales": 434149,
+    "variable_cost": 285645,
+    "ads": 94236,
+    "cm2": 54268,
+    "change_cm2": 7458
+  },
+  {
+    "month": "2025-03-01",
+    "channel": "Market B",
+    "units": 743,
+    "net_sales": 295958,
+    "variable_cost": 204211,
+    "ads": 67531,
+    "cm2": 24216,
+    "change_cm2": 9149
+  },
+  {
+    "month": "2025-03-01",
+    "channel": "Market C",
+    "units": 524,
+    "net_sales": 200295,
+    "variable_cost": 131096,
+    "ads": 41982,
+    "cm2": 27217,
+    "change_cm2": 5310
+  },
+  {
+    "month": "2025-03-01",
+    "channel": "Quick",
+    "units": 445,
+    "net_sales": 175867,
+    "variable_cost": 125276,
+    "ads": 33096,
+    "cm2": 17495,
+    "change_cm2": 4756
+  },
+  {
+    "month": "2025-03-01",
+    "channel": "Web",
+    "units": 1593,
+    "net_sales": 586661,
+    "variable_cost": 304149,
+    "ads": 146689,
+    "cm2": 135823,
+    "change_cm2": 6934
+  },
+  {
+    "month": "2025-04-01",
+    "channel": "Market A",
+    "units": 1108,
+    "net_sales": 432725,
+    "variable_cost": 283086,
+    "ads": 95206,
+    "cm2": 54433,
+    "change_cm2": 165
+  },
+  {
+    "month": "2025-04-01",
+    "channel": "Market B",
+    "units": 739,
+    "net_sales": 280214,
+    "variable_cost": 194946,
+    "ads": 66334,
+    "cm2": 18934,
+    "change_cm2": -5282
+  },
+  {
+    "month": "2025-04-01",
+    "channel": "Market C",
+    "units": 481,
+    "net_sales": 177966,
+    "variable_cost": 117309,
+    "ads": 40724,
+    "cm2": 19933,
+    "change_cm2": -7284
+  },
+  {
+    "month": "2025-04-01",
+    "channel": "Quick",
+    "units": 423,
+    "net_sales": 166343,
+    "variable_cost": 118694,
+    "ads": 32986,
+    "cm2": 14663,
+    "change_cm2": -2832
+  },
+  {
+    "month": "2025-04-01",
+    "channel": "Web",
+    "units": 1603,
+    "net_sales": 599895,
+    "variable_cost": 310382,
+    "ads": 145228,
+    "cm2": 144285,
+    "change_cm2": 8462
+  },
+  {
+    "month": "2025-05-01",
+    "channel": "Market A",
+    "units": 1181,
+    "net_sales": 457887,
+    "variable_cost": 298902,
+    "ads": 97166,
+    "cm2": 61819,
+    "change_cm2": 7386
+  },
+  {
+    "month": "2025-05-01",
+    "channel": "Market B",
+    "units": 790,
+    "net_sales": 311369,
+    "variable_cost": 215087,
+    "ads": 71656,
+    "cm2": 24626,
+    "change_cm2": 5692
+  },
+  {
+    "month": "2025-05-01",
+    "channel": "Market C",
+    "units": 512,
+    "net_sales": 192808,
+    "variable_cost": 126008,
+    "ads": 43558,
+    "cm2": 23242,
+    "change_cm2": 3309
+  },
+  {
+    "month": "2025-05-01",
+    "channel": "Quick",
+    "units": 458,
+    "net_sales": 178006,
+    "variable_cost": 126828,
+    "ads": 34666,
+    "cm2": 16512,
+    "change_cm2": 1849
+  },
+  {
+    "month": "2025-05-01",
+    "channel": "Web",
+    "units": 1626,
+    "net_sales": 617826,
+    "variable_cost": 318480,
+    "ads": 148570,
+    "cm2": 150776,
+    "change_cm2": 6491
+  },
+  {
+    "month": "2025-06-01",
+    "channel": "Market A",
+    "units": 1192,
+    "net_sales": 460590,
+    "variable_cost": 302534,
+    "ads": 97160,
+    "cm2": 60896,
+    "change_cm2": -923
+  },
+  {
+    "month": "2025-06-01",
+    "channel": "Market B",
+    "units": 782,
+    "net_sales": 317212,
+    "variable_cost": 217071,
+    "ads": 68390,
+    "cm2": 31751,
+    "change_cm2": 7125
+  },
+  {
+    "month": "2025-06-01",
+    "channel": "Market C",
+    "units": 540,
+    "net_sales": 190988,
+    "variable_cost": 128580,
+    "ads": 43208,
+    "cm2": 19200,
+    "change_cm2": -4042
+  },
+  {
+    "month": "2025-06-01",
+    "channel": "Quick",
+    "units": 470,
+    "net_sales": 184550,
+    "variable_cost": 131881,
+    "ads": 34520,
+    "cm2": 18149,
+    "change_cm2": 1637
+  },
+  {
+    "month": "2025-06-01",
+    "channel": "Web",
+    "units": 1616,
+    "net_sales": 611647,
+    "variable_cost": 314413,
+    "ads": 149045,
+    "cm2": 148189,
+    "change_cm2": -2587
+  },
+  {
+    "month": "2025-07-01",
+    "channel": "Market A",
+    "units": 1263,
+    "net_sales": 488849,
+    "variable_cost": 318898,
+    "ads": 100295,
+    "cm2": 69656,
+    "change_cm2": 8760
+  },
+  {
+    "month": "2025-07-01",
+    "channel": "Market B",
+    "units": 827,
+    "net_sales": 307071,
+    "variable_cost": 214431,
+    "ads": 72005,
+    "cm2": 20635,
+    "change_cm2": -11116
+  },
+  {
+    "month": "2025-07-01",
+    "channel": "Market C",
+    "units": 547,
+    "net_sales": 211295,
+    "variable_cost": 138349,
+    "ads": 45669,
+    "cm2": 27277,
+    "change_cm2": 8077
+  },
+  {
+    "month": "2025-07-01",
+    "channel": "Quick",
+    "units": 470,
+    "net_sales": 186276,
+    "variable_cost": 132961,
+    "ads": 36490,
+    "cm2": 16825,
+    "change_cm2": -1324
+  },
+  {
+    "month": "2025-07-01",
+    "channel": "Web",
+    "units": 1723,
+    "net_sales": 659216,
+    "variable_cost": 334194,
+    "ads": 159491,
+    "cm2": 165531,
+    "change_cm2": 17342
+  },
+  {
+    "month": "2025-08-01",
+    "channel": "Market A",
+    "units": 1226,
+    "net_sales": 469120,
+    "variable_cost": 306869,
+    "ads": 102940,
+    "cm2": 59311,
+    "change_cm2": -10345
+  },
+  {
+    "month": "2025-08-01",
+    "channel": "Market B",
+    "units": 807,
+    "net_sales": 310578,
+    "variable_cost": 214643,
+    "ads": 75348,
+    "cm2": 20587,
+    "change_cm2": -48
+  },
+  {
+    "month": "2025-08-01",
+    "channel": "Market C",
+    "units": 604,
+    "net_sales": 230633,
+    "variable_cost": 149485,
+    "ads": 47517,
+    "cm2": 33631,
+    "change_cm2": 6354
+  },
+  {
+    "month": "2025-08-01",
+    "channel": "Quick",
+    "units": 483,
+    "net_sales": 198313,
+    "variable_cost": 140554,
+    "ads": 37238,
+    "cm2": 20521,
+    "change_cm2": 3696
+  },
+  {
+    "month": "2025-08-01",
+    "channel": "Web",
+    "units": 1737,
+    "net_sales": 647979,
+    "variable_cost": 336177,
+    "ads": 159026,
+    "cm2": 152776,
+    "change_cm2": -12755
+  },
+  {
+    "month": "2025-09-01",
+    "channel": "Market A",
+    "units": 1232,
+    "net_sales": 480127,
+    "variable_cost": 312018,
+    "ads": 106412,
+    "cm2": 61697,
+    "change_cm2": 2386
+  },
+  {
+    "month": "2025-09-01",
+    "channel": "Market B",
+    "units": 756,
+    "net_sales": 291590,
+    "variable_cost": 201313,
+    "ads": 71664,
+    "cm2": 18613,
+    "change_cm2": -1974
+  },
+  {
+    "month": "2025-09-01",
+    "channel": "Market C",
+    "units": 570,
+    "net_sales": 209623,
+    "variable_cost": 137865,
+    "ads": 45717,
+    "cm2": 26041,
+    "change_cm2": -7590
+  },
+  {
+    "month": "2025-09-01",
+    "channel": "Quick",
+    "units": 481,
+    "net_sales": 187129,
+    "variable_cost": 133849,
+    "ads": 36500,
+    "cm2": 16780,
+    "change_cm2": -3741
+  },
+  {
+    "month": "2025-09-01",
+    "channel": "Web",
+    "units": 1718,
+    "net_sales": 638832,
+    "variable_cost": 330632,
+    "ads": 159110,
+    "cm2": 149090,
+    "change_cm2": -3686
+  },
+  {
+    "month": "2025-10-01",
+    "channel": "Market A",
+    "units": 1272,
+    "net_sales": 493618,
+    "variable_cost": 322907,
+    "ads": 108491,
+    "cm2": 62220,
+    "change_cm2": 523
+  },
+  {
+    "month": "2025-10-01",
+    "channel": "Market B",
+    "units": 818,
+    "net_sales": 313233,
+    "variable_cost": 215766,
+    "ads": 77729,
+    "cm2": 19738,
+    "change_cm2": 1125
+  },
+  {
+    "month": "2025-10-01",
+    "channel": "Market C",
+    "units": 631,
+    "net_sales": 247127,
+    "variable_cost": 158892,
+    "ads": 48520,
+    "cm2": 39715,
+    "change_cm2": 13674
+  },
+  {
+    "month": "2025-10-01",
+    "channel": "Quick",
+    "units": 521,
+    "net_sales": 208479,
+    "variable_cost": 147412,
+    "ads": 38335,
+    "cm2": 22732,
+    "change_cm2": 5952
+  },
+  {
+    "month": "2025-10-01",
+    "channel": "Web",
+    "units": 1834,
+    "net_sales": 690564,
+    "variable_cost": 355162,
+    "ads": 168068,
+    "cm2": 167334,
+    "change_cm2": 18244
+  },
+  {
+    "month": "2025-11-01",
+    "channel": "Market A",
+    "units": 1509,
+    "net_sales": 517406,
+    "variable_cost": 368703,
+    "ads": 130123,
+    "cm2": 18580,
+    "change_cm2": -43640
+  },
+  {
+    "month": "2025-11-01",
+    "channel": "Market B",
+    "units": 995,
+    "net_sales": 342323,
+    "variable_cost": 255388,
+    "ads": 90106,
+    "cm2": -3171,
+    "change_cm2": -22909
+  },
+  {
+    "month": "2025-11-01",
+    "channel": "Market C",
+    "units": 681,
+    "net_sales": 227102,
+    "variable_cost": 161654,
+    "ads": 57390,
+    "cm2": 8058,
+    "change_cm2": -31657
+  },
+  {
+    "month": "2025-11-01",
+    "channel": "Quick",
+    "units": 588,
+    "net_sales": 204964,
+    "variable_cost": 157176,
+    "ads": 46125,
+    "cm2": 1663,
+    "change_cm2": -21069
+  },
+  {
+    "month": "2025-11-01",
+    "channel": "Web",
+    "units": 2158,
+    "net_sales": 726806,
+    "variable_cost": 415902,
+    "ads": 201168,
+    "cm2": 109736,
+    "change_cm2": -57598
+  },
+  {
+    "month": "2025-12-01",
+    "channel": "Market A",
+    "units": 1350,
+    "net_sales": 536303,
+    "variable_cost": 347948,
+    "ads": 113264,
+    "cm2": 75091,
+    "change_cm2": 56511
+  },
+  {
+    "month": "2025-12-01",
+    "channel": "Market B",
+    "units": 859,
+    "net_sales": 336369,
+    "variable_cost": 232762,
+    "ads": 79577,
+    "cm2": 24030,
+    "change_cm2": 27201
+  },
+  {
+    "month": "2025-12-01",
+    "channel": "Market C",
+    "units": 610,
+    "net_sales": 223070,
+    "variable_cost": 147014,
+    "ads": 50039,
+    "cm2": 26017,
+    "change_cm2": 17959
+  },
+  {
+    "month": "2025-12-01",
+    "channel": "Quick",
+    "units": 512,
+    "net_sales": 200787,
+    "variable_cost": 143695,
+    "ads": 39537,
+    "cm2": 17555,
+    "change_cm2": 15892
+  },
+  {
+    "month": "2025-12-01",
+    "channel": "Web",
+    "units": 1835,
+    "net_sales": 682259,
+    "variable_cost": 350168,
+    "ads": 171333,
+    "cm2": 160758,
+    "change_cm2": 51022
+  },
+  {
+    "month": "2026-01-01",
+    "channel": "Market A",
+    "units": 1423,
+    "net_sales": 535815,
+    "variable_cost": 354172,
+    "ads": 115442,
+    "cm2": 66201,
+    "change_cm2": -8890
+  },
+  {
+    "month": "2026-01-01",
+    "channel": "Market B",
+    "units": 883,
+    "net_sales": 338467,
+    "variable_cost": 234456,
+    "ads": 81547,
+    "cm2": 22464,
+    "change_cm2": -1566
+  },
+  {
+    "month": "2026-01-01",
+    "channel": "Market C",
+    "units": 614,
+    "net_sales": 227082,
+    "variable_cost": 148898,
+    "ads": 52259,
+    "cm2": 25925,
+    "change_cm2": -92
+  },
+  {
+    "month": "2026-01-01",
+    "channel": "Quick",
+    "units": 510,
+    "net_sales": 202435,
+    "variable_cost": 144583,
+    "ads": 40582,
+    "cm2": 17270,
+    "change_cm2": -285
+  },
+  {
+    "month": "2026-01-01",
+    "channel": "Web",
+    "units": 1856,
+    "net_sales": 712222,
+    "variable_cost": 364076,
+    "ads": 176035,
+    "cm2": 172111,
+    "change_cm2": 11353
+  },
+  {
+    "month": "2026-02-01",
+    "channel": "Market A",
+    "units": 1224,
+    "net_sales": 455509,
+    "variable_cost": 302272,
+    "ads": 104710,
+    "cm2": 48527,
+    "change_cm2": -17674
+  },
+  {
+    "month": "2026-02-01",
+    "channel": "Market B",
+    "units": 863,
+    "net_sales": 330998,
+    "variable_cost": 229335,
+    "ads": 76161,
+    "cm2": 25502,
+    "change_cm2": 3038
+  },
+  {
+    "month": "2026-02-01",
+    "channel": "Market C",
+    "units": 614,
+    "net_sales": 228448,
+    "variable_cost": 149904,
+    "ads": 47808,
+    "cm2": 30736,
+    "change_cm2": 4811
+  },
+  {
+    "month": "2026-02-01",
+    "channel": "Quick",
+    "units": 488,
+    "net_sales": 197161,
+    "variable_cost": 139933,
+    "ads": 38380,
+    "cm2": 18848,
+    "change_cm2": 1578
+  },
+  {
+    "month": "2026-02-01",
+    "channel": "Web",
+    "units": 1731,
+    "net_sales": 664186,
+    "variable_cost": 339841,
+    "ads": 162902,
+    "cm2": 161443,
+    "change_cm2": -10668
+  },
+  {
+    "month": "2026-03-01",
+    "channel": "Market A",
+    "units": 1529,
+    "net_sales": 586554,
+    "variable_cost": 383931,
+    "ads": 121612,
+    "cm2": 81011,
+    "change_cm2": 32484
+  },
+  {
+    "month": "2026-03-01",
+    "channel": "Market B",
+    "units": 980,
+    "net_sales": 382914,
+    "variable_cost": 263592,
+    "ads": 82240,
+    "cm2": 37082,
+    "change_cm2": 11580
+  },
+  {
+    "month": "2026-03-01",
+    "channel": "Market C",
+    "units": 685,
+    "net_sales": 264540,
+    "variable_cost": 171404,
+    "ads": 53135,
+    "cm2": 40001,
+    "change_cm2": 9265
+  },
+  {
+    "month": "2026-03-01",
+    "channel": "Quick",
+    "units": 564,
+    "net_sales": 219165,
+    "variable_cost": 156539,
+    "ads": 42587,
+    "cm2": 20039,
+    "change_cm2": 1191
+  },
+  {
+    "month": "2026-03-01",
+    "channel": "Web",
+    "units": 1912,
+    "net_sales": 724899,
+    "variable_cost": 373595,
+    "ads": 181347,
+    "cm2": 169957,
+    "change_cm2": 8514
+  },
+  {
+    "month": "2026-04-01",
+    "channel": "Market A",
+    "units": 1319,
+    "net_sales": 513649,
+    "variable_cost": 335497,
+    "ads": 116414,
+    "cm2": 61738,
+    "change_cm2": -19273
+  },
+  {
+    "month": "2026-04-01",
+    "channel": "Market B",
+    "units": 960,
+    "net_sales": 371805,
+    "variable_cost": 256190,
+    "ads": 127354,
+    "cm2": -11739,
+    "change_cm2": -48821
+  },
+  {
+    "month": "2026-04-01",
+    "channel": "Market C",
+    "units": 654,
+    "net_sales": 256488,
+    "variable_cost": 166829,
+    "ads": 51957,
+    "cm2": 37702,
+    "change_cm2": -2299
+  },
+  {
+    "month": "2026-04-01",
+    "channel": "Quick",
+    "units": 563,
+    "net_sales": 214682,
+    "variable_cost": 154021,
+    "ads": 40987,
+    "cm2": 19674,
+    "change_cm2": -365
+  },
+  {
+    "month": "2026-04-01",
+    "channel": "Web",
+    "units": 1943,
+    "net_sales": 729603,
+    "variable_cost": 377440,
+    "ads": 175653,
+    "cm2": 176510,
+    "change_cm2": 6553
+  },
+  {
+    "month": "2026-05-01",
+    "channel": "Market A",
+    "units": 1510,
+    "net_sales": 581004,
+    "variable_cost": 380183,
+    "ads": 124434,
+    "cm2": 76387,
+    "change_cm2": 14649
+  },
+  {
+    "month": "2026-05-01",
+    "channel": "Market B",
+    "units": 987,
+    "net_sales": 379648,
+    "variable_cost": 263283,
+    "ads": 138435,
+    "cm2": -22070,
+    "change_cm2": -10331
+  },
+  {
+    "month": "2026-05-01",
+    "channel": "Market C",
+    "units": 691,
+    "net_sales": 256625,
+    "variable_cost": 167880,
+    "ads": 55506,
+    "cm2": 33239,
+    "change_cm2": -4463
+  },
+  {
+    "month": "2026-05-01",
+    "channel": "Quick",
+    "units": 557,
+    "net_sales": 229415,
+    "variable_cost": 162813,
+    "ads": 42898,
+    "cm2": 23704,
+    "change_cm2": 4030
+  },
+  {
+    "month": "2026-05-01",
+    "channel": "Web",
+    "units": 2070,
+    "net_sales": 774128,
+    "variable_cost": 400998,
+    "ads": 190653,
+    "cm2": 182477,
+    "change_cm2": 5967
+  },
+  {
+    "month": "2026-06-01",
+    "channel": "Market A",
+    "units": 1465,
+    "net_sales": 565798,
+    "variable_cost": 372032,
+    "ads": 122702,
+    "cm2": 71064,
+    "change_cm2": -5323
+  },
+  {
+    "month": "2026-06-01",
+    "channel": "Market B",
+    "units": 933,
+    "net_sales": 362730,
+    "variable_cost": 252304,
+    "ads": 133896,
+    "cm2": -23470,
+    "change_cm2": -1400
+  },
+  {
+    "month": "2026-06-01",
+    "channel": "Market C",
+    "units": 709,
+    "net_sales": 271362,
+    "variable_cost": 175041,
+    "ads": 53562,
+    "cm2": 42759,
+    "change_cm2": 9520
+  },
+  {
+    "month": "2026-06-01",
+    "channel": "Quick",
+    "units": 565,
+    "net_sales": 224855,
+    "variable_cost": 159846,
+    "ads": 41571,
+    "cm2": 23438,
+    "change_cm2": -266
+  },
+  {
+    "month": "2026-06-01",
+    "channel": "Web",
+    "units": 1952,
+    "net_sales": 742788,
+    "variable_cost": 382692,
+    "ads": 183096,
+    "cm2": 177000,
+    "change_cm2": -5477
+  }
+]

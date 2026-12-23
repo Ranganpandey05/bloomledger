@@ -1,5 +1,9 @@
 # Stockroom Atlas
 
+[Local PySpark pipeline](cloud/atlas_spark.py) · [Reconciliation checks](cloud/verify_months.py) · [AWS architecture and setup](cloud/README.md)
+
+The Spark pipeline reads the same two CSVs as the local analysis. Compare all 90 month and channel combinations with the SQLite export, including the first month where no prior contribution exists. The AWS section is a design exercise.
+
 **500 units. Five channels. A supplier seven days late. Where should the stock go?**
 
 [Open Rescue Room](https://ranganpandey05.github.io/bloomledger/) · [Explore the analysis notebook](notebooks/Business_review.ipynb) · [Power BI project](docs/powerbi.md) · [Original BloomLedger case](RETAIL.md)
